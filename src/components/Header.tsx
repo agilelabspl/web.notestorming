@@ -33,7 +33,8 @@ export function Header({ site, lang }: { site: SiteContent; lang: Locale }) {
     };
   }, [open]);
 
-  const isActive = (page: string) => pathname === pageHref(lang, page);
+  // Aktywna sekcja także na podstronach (np. /pl/narzedzia/kategoria-1/narzedzie-1/).
+  const isActive = (page: string) => (pathname.endsWith("/") ? pathname : `${pathname}/`).startsWith(pageHref(lang, page));
 
   return (
     <>

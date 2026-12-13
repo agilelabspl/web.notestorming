@@ -5,6 +5,7 @@ import sitePl from "@/content/pl/site.json";
 import homePl from "@/content/pl/home.json";
 import academyPl from "@/content/pl/academy.json";
 import pagesPl from "@/content/pl/pages.json";
+import toolsPl from "@/content/pl/tools.json";
 
 export type NoteColor = "yellow" | "navy" | "gray" | "black";
 
@@ -51,7 +52,7 @@ export type HomeContent = {
     notesNote: string;
     cta: PageLink;
   };
-  tools: { title: string; subtitle: string; items: { name: string; text: string; color: NoteColor }[]; cta: PageLink };
+  tools: { title: string; subtitle: string; note: string; cta: PageLink };
   audience: {
     title: string;
     subtitle: string;
@@ -82,6 +83,8 @@ export type PageBlock =
 
 export type PageContent = {
   slug: string;
+  /** true = strona ma własny szablon (np. katalog narzędzi), nie generyczny [slug]. */
+  custom?: boolean;
   title: string;
   breadcrumb?: string;
   meta: { description: string };
@@ -90,12 +93,54 @@ export type PageContent = {
   related: PageLink[];
 };
 
+export type ToolCategory = { slug: string; name: string; description: string };
+
+export type Tool = {
+  slug: string;
+  name: string;
+  category: string;
+  order: number;
+  featured: boolean;
+  color: NoteColor;
+  icon: string;
+  short: string;
+  description: string;
+  whenToUse: string[];
+  related: string[];
+};
+
+export type ToolsContent = {
+  ui: {
+    searchLabel: string;
+    searchPlaceholder: string;
+    categoryLabel: string;
+    all: string;
+    sortLabel: string;
+    sortBook: string;
+    sortAlpha: string;
+    count: string;
+    empty: string;
+    cardCta: string;
+    categoryHeading: string;
+    whenHeading: string;
+    visualPlaceholder: string;
+    relatedHeading: string;
+    ctaHeading: string;
+    ctaAcademy: PageLink;
+    ctaBook: PageLink;
+    allTools: PageLink;
+  };
+  categories: ToolCategory[];
+  tools: Tool[];
+};
+
 const content = {
   pl: {
     site: sitePl as SiteContent,
     home: homePl as HomeContent,
     academy: academyPl as AcademyContent,
     pages: pagesPl as PageContent[],
+    tools: toolsPl as ToolsContent,
   },
 } satisfies Record<Locale, unknown>;
 
@@ -105,3 +150,9 @@ export const getAcademy = (lang: Locale) => content[lang].academy;
 export const getPages = (lang: Locale) => content[lang].pages;
 export const getPage = (lang: Locale, slug: string) =>
   content[lang].pages.find((p) => p.slug === slug);
+
+export const getToolsContent = (lang: Locale) => content[lang].tools;
+export const getTool = (lang: Locale, slug: string) =>
+  content[lang].tools.tools.find((t) => t.slug === slug);
+export const getToolCategory = (lang: Locale, slug: string) =>
+  content[lang].tools.categories.find((c) => c.slug === slug);

@@ -24,12 +24,11 @@
   },
   {
     "slug": "narzedzia",
+    "custom": true,
     "title": "Narzędzia Notestorming",
     "meta": { "description": "Katalog 50 narzędzi facylitacyjnych. Analiza problemów, generowanie pomysłów, podejmowanie decyzji. Wszystko z karteczkami." },
     "lead": "Katalog 50 narzędzi facylitacyjnych. Analiza problemów, generowanie pomysłów, podejmowanie decyzji. Wszystko z karteczkami.",
-    "blocks": [
-      { "type": "placeholder", "heading": "Katalog narzędzi", "text": "[Lista 50 narzędzi PL: nazwy, kategorie i 1 lub 2 zdania opisu od Darka. Potem filtry po kategorii, wyszukiwarka i podstrony narzędzi.]" }
-    ],
+    "blocks": [],
     "related": [
       { "label": "Naucz się stosować narzędzia w praktyce", "page": "akademia" },
       { "label": "Wszystkie narzędzia w książce", "page": "sklep" },

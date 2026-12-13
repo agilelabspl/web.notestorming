@@ -12,7 +12,7 @@ import {
   Trainings,
   Trust,
 } from "@/components/home/HomeSections";
-import { getAcademy, getHome } from "@/lib/content";
+import { getAcademy, getHome, getToolsContent } from "@/lib/content";
 import { hasLocale } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
@@ -33,7 +33,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
     <>
       <Hero {...p} />
       <About {...p} />
-      <Tools {...p} />
+      <Tools {...p} tools={getToolsContent(lang)} />
       <Audience {...p} />
       <Academy {...p} academy={academy} />
       <Trainings {...p} />

@@ -1,14 +1,15 @@
 // 10 sekcji strony głównej wg Dokumentu 2 (rozdz. 3), treści z Dokumentu 3 (rozdz. 5).
 import Link from "next/link";
 import { ArrowRight, BookOpen, CalendarDays } from "lucide-react";
-import type { AcademyContent, HomeContent } from "@/lib/content";
+import type { AcademyContent, HomeContent, ToolsContent } from "@/lib/content";
 import type { Locale } from "@/lib/i18n";
-import { pageHref } from "@/lib/paths";
+import { pageHref, toolsHref } from "@/lib/paths";
 import { AcademyPath } from "../AcademyPath";
 import { Icon } from "../icons";
 import { NewsletterForm } from "../NewsletterForm";
 import { Photo } from "../Photo";
 import { StickyNote } from "../StickyNote";
+import { ToolCard } from "../tools/ToolCard";
 import { Txt } from "../Txt";
 
 type P = { home: HomeContent; lang: Locale };
@@ -117,30 +118,25 @@ export function About({ home, lang }: P) {
   );
 }
 
-/* 3. Narzędzia (teaser) */
-export function Tools({ home, lang }: P) {
+/* 3. Narzędzia (teaser): wyróżnione narzędzia z tools.json */
+export function Tools({ home, lang, tools }: P & { tools: ToolsContent }) {
   const t = home.tools;
+  const catName = Object.fromEntries(tools.categories.map((c) => [c.slug, c.name]));
+  const featured = tools.tools.filter((x) => x.featured).sort((a, b) => a.order - b.order);
   return (
     <section className="bg-bg-muted py-section">
       <div className="container-site">
         <SectionHead title={t.title} subtitle={t.subtitle} />
-        <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {t.items.map((tool, i) => (
-            <li key={i} className="card group flex items-center gap-5 p-6">
-              <StickyNote
-                color={tool.color}
-                icon="note"
-                rotate={[-3, 2, -1, 3, -2, 1][i]}
-                className="w-20 shrink-0 transition-transform group-hover:rotate-2"
+        <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map((tool, i) => (
+            <li key={tool.slug}>
+              <ToolCard
+                tool={tool}
+                href={toolsHref(lang, tool.category, tool.slug)}
+                categoryName={catName[tool.category] ?? tool.category}
+                cta={tools.ui.cardCta}
+                rotate={[-3, 2, -1, 3, -2, 1][i % 6]}
               />
-              <div>
-                <h3 className="text-lg font-black text-brand-navy">
-                  <Txt>{tool.name}</Txt>
-                </h3>
-                <p className="mt-1 text-sm text-neutral-700">
-                  <Txt>{tool.text}</Txt>
-                </p>
-              </div>
             </li>
           ))}
         </ul>

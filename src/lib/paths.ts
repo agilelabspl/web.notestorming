@@ -6,3 +6,7 @@ export const pageHref = (lang: Locale, page: string) =>
 
 /** Ścieżka do pliku z public/. Next nie dokleja basePath do src obrazów. */
 export const asset = (path: string) => `${basePath}${path}`;
+
+/** Katalog: /pl/narzedzia/, kategoria: /pl/narzedzia/[kategoria]/, narzędzie: .../[narzedzie]/ */
+export const toolsHref = (lang: Locale, category?: string, tool?: string) =>
+  `/${lang}/narzedzia/${category ? `${category}/` : ""}${tool ? `${tool}/` : ""}`;

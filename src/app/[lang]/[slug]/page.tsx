@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
 import { AcademyPath } from "@/components/AcademyPath";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import { Txt } from "@/components/Txt";
 import { getAcademy, getPage, getPages, getSite, type PageBlock } from "@/lib/content";
 import { hasLocale, locales, type Locale } from "@/lib/i18n";
@@ -12,7 +11,11 @@ import { pageHref } from "@/lib/paths";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return locales.flatMap((lang) => getPages(lang).map((p) => ({ lang, slug: p.slug })));
+  return locales.flatMap((lang) =>
+    getPages(lang)
+      .filter((p) => !p.custom)
+      .map((p) => ({ lang, slug: p.slug })),
+  );
 }
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/[slug]">): Promise<Metadata> {
@@ -120,31 +123,19 @@ export default async function SubPage({ params }: PageProps<"/[lang]/[slug]">) {
   const { lang, slug } = await params;
   if (!hasLocale(lang)) notFound();
   const page = getPage(lang, slug);
-  if (!page) notFound();
+  if (!page || page.custom) notFound();
   const site = getSite(lang);
 
   return (
     <>
-      <header className="relative overflow-hidden bg-gradient-to-b from-white to-[#f8f8f8] pb-14 pt-10 md:pb-20 md:pt-14">
-        {/* mini karteczki dekoracyjne (Dok. 1, rozdz. 8), ukryte na mobile */}
-        <div aria-hidden className="pointer-events-none absolute inset-0 hidden md:block">
-          <span className="absolute right-[12%] top-10 h-4 w-4 rotate-12 bg-brand-yellow opacity-60" />
-          <span className="absolute right-[20%] top-28 h-3 w-3 -rotate-6 bg-brand-navy opacity-40" />
-          <span className="absolute right-[8%] top-40 h-5 w-5 rotate-3 bg-brand-gray opacity-50" />
-        </div>
-        <div className="container-site relative">
-          <Breadcrumbs
-            items={[
-              { label: site.breadcrumbHome, href: pageHref(lang, "") },
-              { label: page.breadcrumb ?? page.title },
-            ]}
-          />
-          <h1 className="mt-6 max-w-4xl text-h1 font-black text-brand-navy">{page.title}</h1>
-          <p className="mt-6 max-w-3xl text-body text-neutral-800 md:text-xl">
-            <Txt>{page.lead}</Txt>
-          </p>
-        </div>
-      </header>
+      <PageHeader
+        crumbs={[
+          { label: site.breadcrumbHome, href: pageHref(lang, "") },
+          { label: page.breadcrumb ?? page.title },
+        ]}
+        title={page.title}
+        lead={page.lead}
+      />
 
       {page.blocks.length > 0 && (
         <div className="container-site space-y-16 py-section">
@@ -154,22 +145,9 @@ export default async function SubPage({ params }: PageProps<"/[lang]/[slug]">) {
         </div>
       )}
 
-      {page.related.length > 0 && (
-        <aside className="bg-bg-muted py-14">
-          <div className="container-site">
-            <h2 className="text-h3 font-black text-brand-navy">Zobacz także</h2>
-            <ul className="mt-6 flex flex-wrap gap-3">
-              {page.related.map((r) => (
-                <li key={r.page + r.label}>
-                  <Link href={pageHref(lang, r.page)} className="btn btn-outline gap-2 !normal-case !font-bold">
-                    {r.label} <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </aside>
-      )}
+      <RelatedLinks
+        links={page.related.map((r) => ({ label: r.label, href: pageHref(lang, r.page) }))}
+      />
     </>
   );
 }

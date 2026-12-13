@@ -7,73 +7,151 @@
     "title": "Notestorming: kreatywność przyklejona do ściany",
     "titleNote": "Hasło A z Dokumentu 3. Alternatywa B: „Rozwiązujcie problemy razem. Karteczka po karteczce.” Wybór: Darek.",
     "subtitle": "50 narzędzi do rozwiązywania problemów i podejmowania decyzji w grupie, z karteczkami samoprzylepnymi. Metoda rozwijana od 11 lat w pracy z zespołami.",
-    "image": { "src": "/images/hero-sesja", "alt": "Zespół pracuje przy stole, za nim ściana z karteczkami samoprzylepnymi (ilustracja)" },
-    "primary": { "label": "Sprawdź narzędzia", "page": "narzedzia" },
-    "secondary": { "label": "Zapisz się na szkolenie", "page": "kalendarz" }
+    "image": {
+      "src": "/images/hero-sesja",
+      "alt": "Zespół pracuje przy stole, za nim ściana z karteczkami samoprzylepnymi (ilustracja)"
+    },
+    "primary": {
+      "label": "Sprawdź narzędzia",
+      "page": "narzedzia"
+    },
+    "secondary": {
+      "label": "Zapisz się na szkolenie",
+      "page": "kalendarz"
+    }
   },
   "about": {
     "title": "Jedna metoda. 50 narzędzi. Konkretne decyzje.",
     "text": "Notestorming® to autorska metoda dr. Dariusza Górasa, w której zespół rozwiązuje problemy i podejmuje decyzje, pracując na karteczkach samoprzylepnych. Każde z 50 narzędzi ma jasną strukturę i cel: od analizy przyczyn, przez szukanie pomysłów, po wybór rozwiązania i plan działania. Wystarczą ściana, karteczki i ludzie, którzy chcą coś zmienić.",
-    "image": { "src": "/images/czym-jest", "alt": "Uczestnicy sesji przyklejają karteczki na szklanej ścianie (ilustracja)" },
+    "image": {
+      "src": "/images/czym-jest",
+      "alt": "Uczestnicy sesji przyklejają karteczki na szklanej ścianie (ilustracja)"
+    },
     "notes": [
-      { "label": "Analizuj", "icon": "search", "color": "yellow" },
-      { "label": "Szukaj", "icon": "lightbulb", "color": "navy" },
-      { "label": "Porządkuj", "icon": "grid", "color": "gray" },
-      { "label": "Decyduj", "icon": "target", "color": "black" }
+      {
+        "label": "Analizuj",
+        "icon": "search",
+        "color": "yellow"
+      },
+      {
+        "label": "Szukaj",
+        "icon": "lightbulb",
+        "color": "navy"
+      },
+      {
+        "label": "Porządkuj",
+        "icon": "grid",
+        "color": "gray"
+      },
+      {
+        "label": "Decyduj",
+        "icon": "target",
+        "color": "black"
+      }
     ],
     "notesNote": "[hasła na karteczkach do potwierdzenia: mają odpowiadać kategoriom narzędzi z książki]",
-    "cta": { "label": "Dowiedz się więcej o metodzie", "page": "o-notestorming" }
+    "cta": {
+      "label": "Dowiedz się więcej o metodzie",
+      "page": "o-notestorming"
+    }
   },
   "tools": {
     "title": "Poznaj narzędzia Notestorming",
     "subtitle": "Każde narzędzie to gotowy przepis na część warsztatu. Zaczynasz od problemu, dobierasz narzędzie.",
-    "items": [
-      { "name": "[Narzędzie 1: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "yellow" },
-      { "name": "[Narzędzie 2: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "navy" },
-      { "name": "[Narzędzie 3: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "gray" },
-      { "name": "[Narzędzie 4: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "black" },
-      { "name": "[Narzędzie 5: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "yellow" },
-      { "name": "[Narzędzie 6: UZUPEŁNIJ]", "text": "[Jaki problem rozwiązuje: UZUPEŁNIJ]", "color": "navy" }
-    ],
-    "cta": { "label": "Zobacz wszystkie 50 narzędzi", "page": "narzedzia" }
+    "cta": {
+      "label": "Zobacz wszystkie 50 narzędzi",
+      "page": "narzedzia"
+    },
+    "note": "Na stronie głównej pokazujemy narzędzia z \"featured\": true w tools.json (Darek wybiera 6 do 8)."
   },
   "audience": {
     "title": "Dla kogo jest Notestorming?",
     "subtitle": "Dla każdego, kto prowadzi ludzi przez problem do decyzji.",
     "items": [
-      { "title": "Nauczyciele, edukatorzy i animatorzy", "text": "Zajęcia, na których każdy uczestnik pracuje, a nie tylko słucha.", "icon": "graduation", "page": "akademia" },
-      { "title": "Coachowie i terapeuci", "text": "Wizualna struktura, która pomaga klientowi uporządkować myśli i zobaczyć opcje.", "icon": "heart", "page": "akademia" },
-      { "title": "Scrum Masterzy, Agile Coache, eksperci Lean", "text": "Retrospektywy i warsztaty spoza utartych trzech formatów.", "icon": "cycle", "page": "akademia" },
-      { "title": "Kierownicy projektów i liderzy zespołów", "text": "Spotkania, które kończą się decyzją i planem, a nie kolejną dyskusją.", "icon": "clipboard", "page": "akademia" },
-      { "title": "Dyrektorzy, prezesi i właściciele firm", "text": "Włączenie zespołu w rozwiązywanie problemów firmy przy zachowaniu kontroli nad procesem.", "icon": "building", "page": "dla-firm" },
-      { "title": "HR, biznes partnerzy i specjaliści", "text": "Sprawdzone procesy pracy grupowej nad problemami organizacji.", "icon": "users", "page": "dla-firm" }
+      {
+        "title": "Nauczyciele, edukatorzy i animatorzy",
+        "text": "Zajęcia, na których każdy uczestnik pracuje, a nie tylko słucha.",
+        "icon": "graduation",
+        "page": "akademia"
+      },
+      {
+        "title": "Coachowie i terapeuci",
+        "text": "Wizualna struktura, która pomaga klientowi uporządkować myśli i zobaczyć opcje.",
+        "icon": "heart",
+        "page": "akademia"
+      },
+      {
+        "title": "Scrum Masterzy, Agile Coache, eksperci Lean",
+        "text": "Retrospektywy i warsztaty spoza utartych trzech formatów.",
+        "icon": "cycle",
+        "page": "akademia"
+      },
+      {
+        "title": "Kierownicy projektów i liderzy zespołów",
+        "text": "Spotkania, które kończą się decyzją i planem, a nie kolejną dyskusją.",
+        "icon": "clipboard",
+        "page": "akademia"
+      },
+      {
+        "title": "Dyrektorzy, prezesi i właściciele firm",
+        "text": "Włączenie zespołu w rozwiązywanie problemów firmy przy zachowaniu kontroli nad procesem.",
+        "icon": "building",
+        "page": "dla-firm"
+      },
+      {
+        "title": "HR, biznes partnerzy i specjaliści",
+        "text": "Sprawdzone procesy pracy grupowej nad problemami organizacji.",
+        "icon": "users",
+        "page": "dla-firm"
+      }
     ],
     "linkLabel": "Sprawdź ofertę"
   },
   "academy": {
     "title": "Akademia Notestormingu",
     "subtitle": "Ścieżka rozwoju od pierwszej sesji do certyfikacji.",
-    "cta": { "label": "Poznaj Akademię", "page": "akademia" }
+    "cta": {
+      "label": "Poznaj Akademię",
+      "page": "akademia"
+    }
   },
   "trainings": {
     "title": "Najbliższe terminy",
     "empty": "Kolejne terminy w przygotowaniu. Zostaw email, damy znać jako pierwszym.",
-    "cta": { "label": "Zobacz pełny kalendarz", "page": "kalendarz" }
+    "cta": {
+      "label": "Zobacz pełny kalendarz",
+      "page": "kalendarz"
+    }
   },
   "book": {
     "title": "„Notestorming. Atlas narzędzi”",
     "text": "50 narzędzi opisanych krok po kroku, z przykładami, wariantami i wskazówkami dla prowadzącego. Wydawnictwo Onepress, 2024.",
     "availability": "[Dostępność do potwierdzenia: wydanie papierowe PL; wydanie angielskie; wersja cyfrowa po wyjaśnieniu praw z wydawcą]",
     "coverPlaceholder": "[okładka PL w wysokiej rozdzielczości: UZUPEŁNIJ]",
-    "cta": { "label": "Kup książkę", "page": "sklep" }
+    "cta": {
+      "label": "Kup książkę",
+      "page": "sklep"
+    }
   },
   "trust": {
     "title": "Zaufali nam",
     "counters": [
-      { "value": "30", "label": "lat praktyki (od 1996)" },
-      { "value": "11", "label": "lat rozwijania Notestormingu" },
-      { "value": "50", "label": "narzędzi" },
-      { "value": "[?]", "label": "[liczba przeszkolonych osób lub sesji: tylko jeśli Darek potwierdzi]" }
+      {
+        "value": "30",
+        "label": "lat praktyki (od 1996)"
+      },
+      {
+        "value": "11",
+        "label": "lat rozwijania Notestormingu"
+      },
+      {
+        "value": "50",
+        "label": "narzędzi"
+      },
+      {
+        "value": "[?]",
+        "label": "[liczba przeszkolonych osób lub sesji: tylko jeśli Darek potwierdzi]"
+      }
     ],
     "logosNote": "[Logotypy klientów: tylko za pisemną zgodą każdej firmy]",
     "logosCount": 5
@@ -82,16 +160,34 @@
     "title": "Z bloga Notestorming",
     "note": "Sekcja ma być ukryta, dopóki na blogu nie ma co najmniej 3 wpisów (Dokument 3). Teraz widoczna tylko na podglądzie.",
     "items": [
-      { "title": "[Wpis 1: UZUPEŁNIJ]", "date": "[data]", "lead": "[Krótki lead wpisu]" },
-      { "title": "[Wpis 2: UZUPEŁNIJ]", "date": "[data]", "lead": "[Krótki lead wpisu]" },
-      { "title": "[Wpis 3: UZUPEŁNIJ]", "date": "[data]", "lead": "[Krótki lead wpisu]" }
+      {
+        "title": "[Wpis 1: UZUPEŁNIJ]",
+        "date": "[data]",
+        "lead": "[Krótki lead wpisu]"
+      },
+      {
+        "title": "[Wpis 2: UZUPEŁNIJ]",
+        "date": "[data]",
+        "lead": "[Krótki lead wpisu]"
+      },
+      {
+        "title": "[Wpis 3: UZUPEŁNIJ]",
+        "date": "[data]",
+        "lead": "[Krótki lead wpisu]"
+      }
     ],
-    "cta": { "label": "Czytaj więcej", "page": "blog" }
+    "cta": {
+      "label": "Czytaj więcej",
+      "page": "blog"
+    }
   },
   "newsletter": {
     "title": "Bądź na bieżąco z Notestorming",
     "text": "Nowe narzędzia, terminy szkoleń i praktyczne wskazówki. Bez spamu.",
-    "question": { "label": "Masz pytanie? Napisz do nas", "page": "kontakt" }
+    "question": {
+      "label": "Masz pytanie? Napisz do nas",
+      "page": "kontakt"
+    }
   },
   "forms": {
     "nameLabel": "Imię (opcjonalnie)",

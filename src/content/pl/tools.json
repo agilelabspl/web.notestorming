@@ -1,0 +1,1061 @@
+{
+  "_info": "DANE ZASTĘPCZE. Docelowa lista 50 narzędzi (nazwy, kategorie, kolejność z książki, opisy) pochodzi od Darka (Dokument 0; Dokument 3, rozdz. 10).",
+  "ui": {
+    "searchLabel": "Szukaj narzędzia",
+    "searchPlaceholder": "Wpisz nazwę narzędzia",
+    "categoryLabel": "Kategoria",
+    "all": "Wszystkie",
+    "sortLabel": "Sortuj",
+    "sortBook": "Kolejność z książki",
+    "sortAlpha": "Alfabetycznie",
+    "count": "Narzędzia: {n}",
+    "empty": "Nie znaleziono narzędzi. Zmień filtr lub wpisz inną nazwę.",
+    "cardCta": "Sprawdź narzędzie",
+    "categoryHeading": "Kategoria",
+    "whenHeading": "Kiedy stosować",
+    "visualPlaceholder": "[Zdjęcie lub animacja narzędzia w użyciu: UZUPEŁNIJ]",
+    "relatedHeading": "Powiązane narzędzia",
+    "ctaHeading": "Chcesz stosować to narzędzie w praktyce?",
+    "ctaAcademy": {
+      "label": "Naucz się tego narzędzia na szkoleniu",
+      "page": "akademia"
+    },
+    "ctaBook": {
+      "label": "Kup książkę z pełną instrukcją",
+      "page": "sklep"
+    },
+    "allTools": {
+      "label": "Wszystkie narzędzia",
+      "page": "narzedzia"
+    }
+  },
+  "categories": [
+    {
+      "slug": "kategoria-1",
+      "name": "Kategoria 1",
+      "description": "[Opis kategorii: UZUPEŁNIJ]"
+    },
+    {
+      "slug": "kategoria-2",
+      "name": "Kategoria 2",
+      "description": "[Opis kategorii: UZUPEŁNIJ]"
+    },
+    {
+      "slug": "kategoria-3",
+      "name": "Kategoria 3",
+      "description": "[Opis kategorii: UZUPEŁNIJ]"
+    },
+    {
+      "slug": "kategoria-4",
+      "name": "Kategoria 4",
+      "description": "[Opis kategorii: UZUPEŁNIJ]"
+    },
+    {
+      "slug": "kategoria-5",
+      "name": "Kategoria 5",
+      "description": "[Opis kategorii: UZUPEŁNIJ]"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "narzedzie-1",
+      "name": "Narzędzie 1",
+      "category": "kategoria-1",
+      "order": 1,
+      "featured": true,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-2",
+        "narzedzie-3"
+      ]
+    },
+    {
+      "slug": "narzedzie-2",
+      "name": "Narzędzie 2",
+      "category": "kategoria-1",
+      "order": 2,
+      "featured": true,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-3",
+        "narzedzie-4"
+      ]
+    },
+    {
+      "slug": "narzedzie-3",
+      "name": "Narzędzie 3",
+      "category": "kategoria-1",
+      "order": 3,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-4",
+        "narzedzie-5"
+      ]
+    },
+    {
+      "slug": "narzedzie-4",
+      "name": "Narzędzie 4",
+      "category": "kategoria-1",
+      "order": 4,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-5",
+        "narzedzie-6"
+      ]
+    },
+    {
+      "slug": "narzedzie-5",
+      "name": "Narzędzie 5",
+      "category": "kategoria-1",
+      "order": 5,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-6",
+        "narzedzie-7"
+      ]
+    },
+    {
+      "slug": "narzedzie-6",
+      "name": "Narzędzie 6",
+      "category": "kategoria-1",
+      "order": 6,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-7",
+        "narzedzie-8"
+      ]
+    },
+    {
+      "slug": "narzedzie-7",
+      "name": "Narzędzie 7",
+      "category": "kategoria-1",
+      "order": 7,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-8",
+        "narzedzie-9"
+      ]
+    },
+    {
+      "slug": "narzedzie-8",
+      "name": "Narzędzie 8",
+      "category": "kategoria-1",
+      "order": 8,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-9",
+        "narzedzie-10"
+      ]
+    },
+    {
+      "slug": "narzedzie-9",
+      "name": "Narzędzie 9",
+      "category": "kategoria-1",
+      "order": 9,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-10",
+        "narzedzie-1"
+      ]
+    },
+    {
+      "slug": "narzedzie-10",
+      "name": "Narzędzie 10",
+      "category": "kategoria-1",
+      "order": 10,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-1",
+        "narzedzie-2"
+      ]
+    },
+    {
+      "slug": "narzedzie-11",
+      "name": "Narzędzie 11",
+      "category": "kategoria-2",
+      "order": 11,
+      "featured": true,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-12",
+        "narzedzie-13"
+      ]
+    },
+    {
+      "slug": "narzedzie-12",
+      "name": "Narzędzie 12",
+      "category": "kategoria-2",
+      "order": 12,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-13",
+        "narzedzie-14"
+      ]
+    },
+    {
+      "slug": "narzedzie-13",
+      "name": "Narzędzie 13",
+      "category": "kategoria-2",
+      "order": 13,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-14",
+        "narzedzie-15"
+      ]
+    },
+    {
+      "slug": "narzedzie-14",
+      "name": "Narzędzie 14",
+      "category": "kategoria-2",
+      "order": 14,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-15",
+        "narzedzie-16"
+      ]
+    },
+    {
+      "slug": "narzedzie-15",
+      "name": "Narzędzie 15",
+      "category": "kategoria-2",
+      "order": 15,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-16",
+        "narzedzie-17"
+      ]
+    },
+    {
+      "slug": "narzedzie-16",
+      "name": "Narzędzie 16",
+      "category": "kategoria-2",
+      "order": 16,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-17",
+        "narzedzie-18"
+      ]
+    },
+    {
+      "slug": "narzedzie-17",
+      "name": "Narzędzie 17",
+      "category": "kategoria-2",
+      "order": 17,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-18",
+        "narzedzie-19"
+      ]
+    },
+    {
+      "slug": "narzedzie-18",
+      "name": "Narzędzie 18",
+      "category": "kategoria-2",
+      "order": 18,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-19",
+        "narzedzie-20"
+      ]
+    },
+    {
+      "slug": "narzedzie-19",
+      "name": "Narzędzie 19",
+      "category": "kategoria-2",
+      "order": 19,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-20",
+        "narzedzie-11"
+      ]
+    },
+    {
+      "slug": "narzedzie-20",
+      "name": "Narzędzie 20",
+      "category": "kategoria-2",
+      "order": 20,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-11",
+        "narzedzie-12"
+      ]
+    },
+    {
+      "slug": "narzedzie-21",
+      "name": "Narzędzie 21",
+      "category": "kategoria-3",
+      "order": 21,
+      "featured": true,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-22",
+        "narzedzie-23"
+      ]
+    },
+    {
+      "slug": "narzedzie-22",
+      "name": "Narzędzie 22",
+      "category": "kategoria-3",
+      "order": 22,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-23",
+        "narzedzie-24"
+      ]
+    },
+    {
+      "slug": "narzedzie-23",
+      "name": "Narzędzie 23",
+      "category": "kategoria-3",
+      "order": 23,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-24",
+        "narzedzie-25"
+      ]
+    },
+    {
+      "slug": "narzedzie-24",
+      "name": "Narzędzie 24",
+      "category": "kategoria-3",
+      "order": 24,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-25",
+        "narzedzie-26"
+      ]
+    },
+    {
+      "slug": "narzedzie-25",
+      "name": "Narzędzie 25",
+      "category": "kategoria-3",
+      "order": 25,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-26",
+        "narzedzie-27"
+      ]
+    },
+    {
+      "slug": "narzedzie-26",
+      "name": "Narzędzie 26",
+      "category": "kategoria-3",
+      "order": 26,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-27",
+        "narzedzie-28"
+      ]
+    },
+    {
+      "slug": "narzedzie-27",
+      "name": "Narzędzie 27",
+      "category": "kategoria-3",
+      "order": 27,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-28",
+        "narzedzie-29"
+      ]
+    },
+    {
+      "slug": "narzedzie-28",
+      "name": "Narzędzie 28",
+      "category": "kategoria-3",
+      "order": 28,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-29",
+        "narzedzie-30"
+      ]
+    },
+    {
+      "slug": "narzedzie-29",
+      "name": "Narzędzie 29",
+      "category": "kategoria-3",
+      "order": 29,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-30",
+        "narzedzie-21"
+      ]
+    },
+    {
+      "slug": "narzedzie-30",
+      "name": "Narzędzie 30",
+      "category": "kategoria-3",
+      "order": 30,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-21",
+        "narzedzie-22"
+      ]
+    },
+    {
+      "slug": "narzedzie-31",
+      "name": "Narzędzie 31",
+      "category": "kategoria-4",
+      "order": 31,
+      "featured": true,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-32",
+        "narzedzie-33"
+      ]
+    },
+    {
+      "slug": "narzedzie-32",
+      "name": "Narzędzie 32",
+      "category": "kategoria-4",
+      "order": 32,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-33",
+        "narzedzie-34"
+      ]
+    },
+    {
+      "slug": "narzedzie-33",
+      "name": "Narzędzie 33",
+      "category": "kategoria-4",
+      "order": 33,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-34",
+        "narzedzie-35"
+      ]
+    },
+    {
+      "slug": "narzedzie-34",
+      "name": "Narzędzie 34",
+      "category": "kategoria-4",
+      "order": 34,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-35",
+        "narzedzie-36"
+      ]
+    },
+    {
+      "slug": "narzedzie-35",
+      "name": "Narzędzie 35",
+      "category": "kategoria-4",
+      "order": 35,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-36",
+        "narzedzie-37"
+      ]
+    },
+    {
+      "slug": "narzedzie-36",
+      "name": "Narzędzie 36",
+      "category": "kategoria-4",
+      "order": 36,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-37",
+        "narzedzie-38"
+      ]
+    },
+    {
+      "slug": "narzedzie-37",
+      "name": "Narzędzie 37",
+      "category": "kategoria-4",
+      "order": 37,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-38",
+        "narzedzie-39"
+      ]
+    },
+    {
+      "slug": "narzedzie-38",
+      "name": "Narzędzie 38",
+      "category": "kategoria-4",
+      "order": 38,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-39",
+        "narzedzie-40"
+      ]
+    },
+    {
+      "slug": "narzedzie-39",
+      "name": "Narzędzie 39",
+      "category": "kategoria-4",
+      "order": 39,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-40",
+        "narzedzie-31"
+      ]
+    },
+    {
+      "slug": "narzedzie-40",
+      "name": "Narzędzie 40",
+      "category": "kategoria-4",
+      "order": 40,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-31",
+        "narzedzie-32"
+      ]
+    },
+    {
+      "slug": "narzedzie-41",
+      "name": "Narzędzie 41",
+      "category": "kategoria-5",
+      "order": 41,
+      "featured": true,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-42",
+        "narzedzie-43"
+      ]
+    },
+    {
+      "slug": "narzedzie-42",
+      "name": "Narzędzie 42",
+      "category": "kategoria-5",
+      "order": 42,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-43",
+        "narzedzie-44"
+      ]
+    },
+    {
+      "slug": "narzedzie-43",
+      "name": "Narzędzie 43",
+      "category": "kategoria-5",
+      "order": 43,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-44",
+        "narzedzie-45"
+      ]
+    },
+    {
+      "slug": "narzedzie-44",
+      "name": "Narzędzie 44",
+      "category": "kategoria-5",
+      "order": 44,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-45",
+        "narzedzie-46"
+      ]
+    },
+    {
+      "slug": "narzedzie-45",
+      "name": "Narzędzie 45",
+      "category": "kategoria-5",
+      "order": 45,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-46",
+        "narzedzie-47"
+      ]
+    },
+    {
+      "slug": "narzedzie-46",
+      "name": "Narzędzie 46",
+      "category": "kategoria-5",
+      "order": 46,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-47",
+        "narzedzie-48"
+      ]
+    },
+    {
+      "slug": "narzedzie-47",
+      "name": "Narzędzie 47",
+      "category": "kategoria-5",
+      "order": 47,
+      "featured": false,
+      "color": "gray",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-48",
+        "narzedzie-49"
+      ]
+    },
+    {
+      "slug": "narzedzie-48",
+      "name": "Narzędzie 48",
+      "category": "kategoria-5",
+      "order": 48,
+      "featured": false,
+      "color": "black",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-49",
+        "narzedzie-50"
+      ]
+    },
+    {
+      "slug": "narzedzie-49",
+      "name": "Narzędzie 49",
+      "category": "kategoria-5",
+      "order": 49,
+      "featured": false,
+      "color": "yellow",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-50",
+        "narzedzie-41"
+      ]
+    },
+    {
+      "slug": "narzedzie-50",
+      "name": "Narzędzie 50",
+      "category": "kategoria-5",
+      "order": 50,
+      "featured": false,
+      "color": "navy",
+      "icon": "note",
+      "short": "[Jaki problem rozwiązuje, 1 zdanie: UZUPEŁNIJ]",
+      "description": "[Co to narzędzie robi i kiedy je stosować, 2 lub 3 zdania: UZUPEŁNIJ]",
+      "whenToUse": [
+        "[Sytuacja 1: UZUPEŁNIJ]",
+        "[Sytuacja 2: UZUPEŁNIJ]",
+        "[Sytuacja 3: UZUPEŁNIJ]"
+      ],
+      "related": [
+        "narzedzie-41",
+        "narzedzie-42"
+      ]
+    }
+  ]
+}
