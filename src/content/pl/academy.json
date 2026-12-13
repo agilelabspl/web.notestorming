@@ -1,0 +1,9 @@
+{
+  "levels": [
+    { "name": "Adept", "text": "Poznajesz metodę i pierwsze narzędzia.", "status": "", "color": "yellow" },
+    { "name": "Praktyk", "text": "Poszerzasz warsztat i pewniej prowadzisz grupę.", "status": "", "color": "gray" },
+    { "name": "Notestorming Expert", "text": "Zdobywasz certyfikat i pracujesz metodą samodzielnie.", "status": "", "color": "yellow" },
+    { "name": "Notestorming Master", "text": "Rozwijasz metodę i markę, łącząc pracę analogową z cyfrową i AI.", "status": "wkrótce", "color": "black" }
+  ],
+  "levelLink": "Sprawdź"
+}

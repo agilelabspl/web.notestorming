@@ -1,0 +1,61 @@
+{
+  "brand": "Notestorming®",
+  "logoAlt": "Notestorming®",
+  "header": {
+    "groups": [
+      {
+        "label": "O metodzie",
+        "children": [
+          { "label": "O Notestorming", "page": "o-notestorming" },
+          { "label": "O autorze", "page": "o-autorze" }
+        ]
+      }
+    ],
+    "items": [
+      { "label": "Narzędzia", "page": "narzedzia" },
+      { "label": "Akademia", "page": "akademia" },
+      { "label": "Kalendarz", "page": "kalendarz" },
+      { "label": "Sklep", "page": "sklep" },
+      { "label": "Blog", "page": "blog" },
+      { "label": "Dla firm", "page": "dla-firm" },
+      { "label": "Kontakt", "page": "kontakt" }
+    ],
+    "cta": { "label": "Zapisz się na szkolenie", "page": "kalendarz" },
+    "menuOpen": "Otwórz menu",
+    "menuClose": "Zamknij menu"
+  },
+  "footer": {
+    "navHeading": "Nawigacja",
+    "nav": [
+      { "label": "Strona główna", "page": "" },
+      { "label": "O Notestorming", "page": "o-notestorming" },
+      { "label": "Narzędzia", "page": "narzedzia" },
+      { "label": "Akademia", "page": "akademia" },
+      { "label": "Kalendarz", "page": "kalendarz" },
+      { "label": "Sklep", "page": "sklep" },
+      { "label": "Blog", "page": "blog" },
+      { "label": "Dla firm", "page": "dla-firm" },
+      { "label": "Kontakt", "page": "kontakt" },
+      { "label": "O autorze", "page": "o-autorze" },
+      { "label": "FAQ", "page": "faq" }
+    ],
+    "contactHeading": "Kontakt",
+    "contact": [
+      "Maestrium, Łódź",
+      "[email: UZUPEŁNIJ]",
+      "[telefon: UZUPEŁNIJ]"
+    ],
+    "socialHeading": "Social media",
+    "social": [
+      { "label": "LinkedIn", "href": "" },
+      { "label": "Facebook", "href": "" }
+    ],
+    "newsletterHeading": "Newsletter",
+    "newsletterText": "Nowe narzędzia, terminy szkoleń i praktyczne wskazówki. Bez spamu.",
+    "newsletterLink": "Zapisz się",
+    "copyright": "© 2026 Notestorming®",
+    "trademark": "Notestorming® jest zarejestrowanym znakiem towarowym [właściciel: do potwierdzenia przez Darka].",
+    "privacy": { "label": "Polityka prywatności", "page": "polityka-prywatnosci" }
+  },
+  "breadcrumbHome": "Strona główna"
+}

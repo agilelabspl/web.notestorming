@@ -1,0 +1,8 @@
+import { basePath, type Locale } from "./i18n";
+
+/** Adres strony dla next/link (basePath dokleja Next). page "" = strona główna. */
+export const pageHref = (lang: Locale, page: string) =>
+  page ? `/${lang}/${page}/` : `/${lang}/`;
+
+/** Ścieżka do pliku z public/. Next nie dokleja basePath do src obrazów. */
+export const asset = (path: string) => `${basePath}${path}`;

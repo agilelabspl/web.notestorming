@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "o-notestorming",
+    "title": "O Notestorming",
+    "meta": { "description": "Notestorming® to autorska metoda rozwiązywania problemów i podejmowania decyzji w grupie, stworzona przez dr. Dariusza Górasa." },
+    "lead": "Notestorming® to autorska metoda rozwiązywania problemów i podejmowania decyzji w grupie, stworzona przez dr. Dariusza Górasa. Zespół pracuje na karteczkach samoprzylepnych według jednego z 50 opisanych narzędzi. Każde ma określony cel, przebieg i rezultat.",
+    "blocks": [
+      { "type": "text", "heading": "Nazwa", "paragraphs": ["Połączenie słów „note” (karteczka) i „storming” (burza) [znaczenie nazwy potwierdza Darek]."] },
+      { "type": "text", "heading": "Geneza", "paragraphs": ["Metoda wyrosła z 30 lat pracy Darka jako trenera, konsultanta i facylitatora (od 1996 r.) i jest rozwijana od 11 lat. Kamienie milowe: rejestracja znaku Notestorming® [rok], książka „Notestorming. Atlas narzędzi” (Onepress, 2024), wydanie angielskie [status], Akademia Notestormingu [rok startu]."] },
+      { "type": "text", "heading": "Jak to działa w praktyce", "paragraphs": ["Dziś Notestorming to przede wszystkim moderowane sesje (od 2 do 4 dni), na których zespoły rozwiązują realne problemy firmy, podejmują decyzje, budują nowe procesy i procedury, tworzą narzędzia diagnostyczne lub redefiniują działy."] },
+      { "type": "cards", "heading": "Filozofia", "items": [
+        { "title": "Prostota", "text": "Karteczka, marker, ściana." },
+        { "title": "Widoczność", "text": "Każdy głos jest na ścianie, nie tylko najgłośniejszy." },
+        { "title": "Struktura", "text": "Kreatywność potrzebuje ram; narzędzie daje proces zamiast chaosu." },
+        { "title": "Rezultat", "text": "Sesja kończy się decyzją lub planem, nie listą pomysłów." }
+      ] }
+    ],
+    "related": [
+      { "label": "Poznaj wszystkie narzędzia Notestorming", "page": "narzedzia" },
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" },
+      { "label": "Poznaj autora", "page": "o-autorze" },
+      { "label": "Oferta dla organizacji", "page": "dla-firm" }
+    ]
+  },
+  {
+    "slug": "narzedzia",
+    "title": "Narzędzia Notestorming",
+    "meta": { "description": "Katalog 50 narzędzi facylitacyjnych. Analiza problemów, generowanie pomysłów, podejmowanie decyzji. Wszystko z karteczkami." },
+    "lead": "Katalog 50 narzędzi facylitacyjnych. Analiza problemów, generowanie pomysłów, podejmowanie decyzji. Wszystko z karteczkami.",
+    "blocks": [
+      { "type": "placeholder", "heading": "Katalog narzędzi", "text": "[Lista 50 narzędzi PL: nazwy, kategorie i 1 lub 2 zdania opisu od Darka. Potem filtry po kategorii, wyszukiwarka i podstrony narzędzi.]" }
+    ],
+    "related": [
+      { "label": "Naucz się stosować narzędzia w praktyce", "page": "akademia" },
+      { "label": "Wszystkie narzędzia w książce", "page": "sklep" },
+      { "label": "Czytaj więcej na blogu", "page": "blog" }
+    ]
+  },
+  {
+    "slug": "akademia",
+    "title": "Akademia Notestormingu: od Adepta do Mastera",
+    "breadcrumb": "Akademia",
+    "meta": { "description": "Czterostopniowa ścieżka certyfikacyjna: Adept, Praktyk, Expert, Master. Naucz się prowadzić sesje Notestorming." },
+    "lead": "Czterostopniowa ścieżka certyfikacyjna: Adept, Praktyk, Expert, Master. Naucz się prowadzić sesje Notestorming.",
+    "blocks": [
+      { "type": "academy" },
+      { "type": "placeholder", "heading": "Szczegóły poziomów", "text": "[Czas trwania, liczba narzędzi, cena, wymagania wstępne i warunki certyfikacji każdego poziomu: do uzupełnienia przez Darka.]" }
+    ],
+    "related": [
+      { "label": "Zobacz najbliższe szkolenia", "page": "kalendarz" },
+      { "label": "Poznaj narzędzia, których się nauczysz", "page": "narzedzia" },
+      { "label": "Szkolenia zamknięte dla organizacji", "page": "dla-firm" },
+      { "label": "Książka jako materiał szkoleniowy", "page": "sklep" }
+    ]
+  },
+  {
+    "slug": "kalendarz",
+    "title": "Kalendarz szkoleń",
+    "meta": { "description": "Najbliższe terminy szkoleń Akademii Notestormingu." },
+    "lead": "Kolejne terminy w przygotowaniu. Zostaw email, damy znać jako pierwszym.",
+    "blocks": [
+      { "type": "placeholder", "heading": "Terminy", "text": "[Pierwsze terminy szkoleń: daty, miejsca, ceny, liczba miejsc. Potem widok miesięczny, filtry i strony wydarzeń.]" }
+    ],
+    "related": [
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" },
+      { "label": "Pytania o szkolenia", "page": "faq" },
+      { "label": "Sklep", "page": "sklep" }
+    ]
+  },
+  {
+    "slug": "sklep",
+    "title": "Sklep Notestorming",
+    "meta": { "description": "Kup książkę Notestorming. Atlas narzędzi, bilety na szkolenia Akademii Notestormingu." },
+    "lead": "Kup książkę Notestorming. Atlas narzędzi, bilety na szkolenia Akademii Notestormingu.",
+    "blocks": [
+      { "type": "placeholder", "heading": "Produkty", "text": "[Do wyjaśnienia przed startem sklepu: umowa z Onepress (sprzedaż własna, wersja cyfrowa, wydanie EN), dane sprzedawcy, program fakturowy z KSeF, operator płatności.]" }
+    ],
+    "related": [
+      { "label": "Przejrzyj narzędzia z książki", "page": "narzedzia" },
+      { "label": "Naucz się stosować narzędzia w praktyce", "page": "akademia" },
+      { "label": "O autorze książki", "page": "o-autorze" }
+    ]
+  },
+  {
+    "slug": "blog",
+    "title": "Blog Notestorming",
+    "meta": { "description": "Artykuły o technikach facylitacji, narzędziach rozwiązywania problemów i kreatywnym myśleniu w biznesie." },
+    "lead": "Artykuły o technikach facylitacji, narzędziach rozwiązywania problemów i kreatywnym myśleniu w biznesie.",
+    "blocks": [
+      { "type": "list", "heading": "Kategorie", "items": ["Narzędzia", "Facylitacja", "Case study", "Inspiracje", "Aktualności", "Notatki"] },
+      { "type": "placeholder", "heading": "Wpisy", "text": "[Blog rusza w etapie 2 (styczeń i luty 2027) z 3 do 5 artykułami na start.]" }
+    ],
+    "related": [
+      { "label": "Poznaj wszystkie narzędzia Notestorming", "page": "narzedzia" },
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" },
+      { "label": "Książka Notestorming. Atlas narzędzi", "page": "sklep" }
+    ]
+  },
+  {
+    "slug": "dla-firm",
+    "title": "Notestorming w Twojej organizacji",
+    "breadcrumb": "Dla firm",
+    "meta": { "description": "Moderowane sesje Notestorming, szkolenia zamknięte Akademii i wdrożenie metody w organizacji." },
+    "lead": "Wasz zespół, wasz problem, moderowany proces. I decyzja na końcu.",
+    "blocks": [
+      { "type": "cards", "heading": "Co oferujemy", "items": [
+        { "title": "Moderowane sesje Notestorming", "text": "Główna oferta. Od 2 do 4 dni pracy z zespołem nad realnym problemem: rozwiązywanie problemów, podejmowanie decyzji, budowa nowych procesów i procedur, tworzenie narzędzi diagnostycznych, redefinicja działów." },
+        { "title": "Szkolenia zamknięte Akademii", "text": "Poziomy Akademii zrealizowane dla jednego zespołu, w siedzibie firmy lub w wybranym miejscu." },
+        { "title": "Wdrożenie metody", "text": "Przygotowanie wewnętrznych facylitatorów, którzy prowadzą sesje samodzielnie." }
+      ] },
+      { "type": "placeholder", "heading": "Szczegóły", "text": "[Wielkości grup, czas i sposób wyceny: do uzupełnienia przez Darka. Formularz „Opisz nam swój problem” w kolejnym etapie.]" }
+    ],
+    "related": [
+      { "label": "Napisz do nas", "page": "kontakt" },
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" },
+      { "label": "Poznaj wszystkie narzędzia Notestorming", "page": "narzedzia" },
+      { "label": "Zobacz najbliższe szkolenia", "page": "kalendarz" }
+    ]
+  },
+  {
+    "slug": "kontakt",
+    "title": "Kontakt",
+    "meta": { "description": "Kontakt z zespołem Notestorming." },
+    "lead": "Odpowiadamy w ciągu [czas odpowiedzi: ustala Darek].",
+    "blocks": [
+      { "type": "list", "heading": "Dane kontaktowe", "items": ["Maestrium, Łódź [pełny adres: UZUPEŁNIJ]", "[email: UZUPEŁNIJ]", "[telefon: UZUPEŁNIJ]", "[NIP: UZUPEŁNIJ]"] },
+      { "type": "placeholder", "heading": "Formularz kontaktowy", "text": "[Formularz: imię, email, temat (szkolenie, współpraca, media, inne), wiadomość, zgoda RODO. Podłączenie w kolejnym etapie.]" }
+    ],
+    "related": [
+      { "label": "Oferta dla organizacji", "page": "dla-firm" },
+      { "label": "Najczęstsze pytania", "page": "faq" },
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" }
+    ]
+  },
+  {
+    "slug": "o-autorze",
+    "title": "dr Dariusz Góras, twórca Notestorming®",
+    "breadcrumb": "O autorze",
+    "meta": { "description": "dr Dariusz Góras: andragog, trener biznesu, konsultant, coach i facylitator. Twórca metody Notestorming®." },
+    "lead": "Andragog, trener biznesu, konsultant, coach i facylitator.",
+    "blocks": [
+      { "type": "text", "paragraphs": [
+        "Od 1996 r. prowadzi szkolenia, doradztwo i sesje rozwojowe; w 2001 r. założył firmę szkoleniową i doradczą Maestrium w Łodzi. Doktorat z andragogiki uzyskał na Uniwersytecie Łódzkim. Specjalizuje się w rozwoju kompetencji przywódczych, organizacyjnych i miękkich.",
+        "Pracował m.in. dla KGHM Polska Miedź, T-Mobile Polska, Orange Polska, Whirlpool i Rockwool [nazwy klientów: za ich zgodą]. Autor książki „Notestorming. Atlas narzędzi” (Onepress, 2024)."
+      ] },
+      { "type": "placeholder", "heading": "Zdjęcia i publikacje", "text": "[Portret Darka + zdjęcie „w akcji”, link do LinkedIn, publikacje i wystąpienia.]" }
+    ],
+    "related": [
+      { "label": "Zaproś Darka na wydarzenie", "page": "kontakt" },
+      { "label": "O metodzie Notestorming", "page": "o-notestorming" },
+      { "label": "Książka Notestorming. Atlas narzędzi", "page": "sklep" }
+    ]
+  },
+  {
+    "slug": "faq",
+    "title": "Często zadawane pytania",
+    "breadcrumb": "FAQ",
+    "meta": { "description": "Odpowiedzi na najczęstsze pytania o metodę Notestorming, szkolenia i książkę." },
+    "lead": "Odpowiedzi na najczęstsze pytania o metodę, szkolenia i książkę.",
+    "blocks": [
+      { "type": "faq", "items": [
+        { "q": "Czym jest Notestorming?", "a": "Autorska metoda rozwiązywania problemów i podejmowania decyzji w grupie z użyciem karteczek samoprzylepnych; obejmuje 50 opisanych narzędzi." },
+        { "q": "Czy potrzebuję doświadczenia?", "a": "Nie. Poziom Adept jest dla osób, które zaczynają." },
+        { "q": "Ile osób jest na szkoleniu?", "a": "[do potwierdzenia]" },
+        { "q": "Czy są szkolenia online?", "a": "[do potwierdzenia: Darek planuje wersje analogowe i cyfrowe]" },
+        { "q": "Czy dostanę certyfikat?", "a": "[do potwierdzenia: które poziomy kończą się certyfikatem i na jakich warunkach]" },
+        { "q": "Gdzie kupić książkę?", "a": "W naszym sklepie [jeśli umowa pozwala] lub w księgarni wydawnictwa Onepress / Helion." },
+        { "q": "Czy Notestorming działa po angielsku?", "a": "Tak. Książka ma wydanie angielskie [status], a szkolenia po angielsku poprowadzą w przyszłości certyfikowani trenerzy anglojęzyczni." },
+        { "q": "Czy możecie poprowadzić sesję w naszej firmie?", "a": "Tak. Zobacz „Dla firm”." }
+      ] }
+    ],
+    "related": [
+      { "label": "Sprawdź ścieżkę certyfikacji", "page": "akademia" },
+      { "label": "Zobacz najbliższe szkolenia", "page": "kalendarz" },
+      { "label": "Sklep", "page": "sklep" }
+    ]
+  },
+  {
+    "slug": "polityka-prywatnosci",
+    "title": "Polityka prywatności",
+    "meta": { "description": "Polityka prywatności serwisu notestorming.pl." },
+    "lead": "[Treść polityki prywatności i cookies: przygotowuje prawnik.]",
+    "blocks": [],
+    "related": [
+      { "label": "Kontakt", "page": "kontakt" }
+    ]
+  }
+]
