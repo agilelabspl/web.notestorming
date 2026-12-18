@@ -1,18 +1,25 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Caveat, Nunito_Sans } from "next/font/google";
+import { Caveat, Montserrat, Nunito } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { RevealObserver } from "@/components/RevealObserver";
 import { getSite } from "@/lib/content";
 import { hasLocale, indexable, locales } from "@/lib/i18n";
 import "../globals.css";
 
-// Zamiennik Avenir (Dok. 1, rozdz. 3). Avenir/Avenir Next zostają w stosie
-// jako font systemowy Apple, bez osadzania.
-const nunitoSans = Nunito_Sans({
-  variable: "--font-nunito-sans",
+// Fonty z makiet 00–07: Montserrat (nagłówki), Nunito (tekst).
+// Docelowo Avenir Black/Book po dostarczeniu licencji (Dok. 4).
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "700", "900"],
+  weight: ["600", "700", "800"],
+});
+
+const nunito = Nunito({
+  variable: "--font-nunito",
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "600", "700"],
 });
 
 // Licencjonowany font odręczny na karteczki zamiast Segoe Print (Dok. 1, rozdz. 3).
@@ -44,9 +51,12 @@ export default async function LangLayout({
   return (
     <html
       lang={lang}
-      className={`${nunitoSans.variable} ${caveat.variable} antialiased`}
+      className={`${montserrat.variable} ${nunito.variable} ${caveat.variable} antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-screen flex flex-col">
+        {/* Animacje pojawiania się tylko z JS: bez JS treść jest widoczna od razu. */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:p-3">
           Przejdź do treści
         </a>
@@ -55,6 +65,7 @@ export default async function LangLayout({
           {children}
         </main>
         <Footer site={site} lang={lang} />
+        <RevealObserver />
       </body>
     </html>
   );

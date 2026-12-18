@@ -12,34 +12,38 @@ export type NoteColor = "yellow" | "navy" | "gray" | "black";
 /** Link do podstrony: page = slug z pages.json, "" = strona główna. */
 export type PageLink = { label: string; page: string };
 
+/**
+ * Przycisk: page = podstrona, href = kotwica (#...) lub adres zewnętrzny.
+ * Bez page i href przycisk jest zaślepką (adres do uzupełnienia).
+ */
+export type Cta = { label: string; page?: string; href?: string; stubNote?: string };
+
+/** Karteczka z ikoną (ikony: nazwy z components/icons.tsx). */
+export type Note = { label: string; icon: string; color: NoteColor };
+
+/** Zdjęcie: base = /images/nazwa (warianty -800 i -1200 .webp). */
+export type Img = { src: string; alt: string };
+
 export type SiteContent = {
   brand: string;
   logoAlt: string;
   header: {
-    groups: { label: string; children: PageLink[] }[];
     items: PageLink[];
-    cta: PageLink;
+    langCurrent: string;
+    langOther: string;
+    langOtherNote: string;
     menuOpen: string;
     menuClose: string;
   };
   footer: {
-    navHeading: string;
-    nav: PageLink[];
-    contactHeading: string;
-    contact: string[];
-    socialHeading: string;
-    social: { label: string; href: string }[];
-    newsletterHeading: string;
-    newsletterText: string;
-    newsletterLink: string;
-    copyright: string;
-    trademark: string;
-    privacy: PageLink;
+    tagline: string;
+    columns: { heading: string; links: PageLink[] }[];
+    brand: string;
+    legal: PageLink[];
   };
   breadcrumbHome: string;
+  photoCaption: string;
 };
-
-type Img = { src: string; alt: string };
 
 export type HomeContent = {
   meta: { title: string; description: string };
