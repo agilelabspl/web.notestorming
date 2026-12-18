@@ -1,0 +1,233 @@
+{
+  "_info": "Treści widoków z makiet 03 do 07 (grudzień 2026). Myślniki z makiet zamienione na dwukropki i kropki.",
+  "akademia": {
+    "hero": {
+      "title": "Akademia Notestormingu",
+      "lead": "Od pierwszego narzędzia do samodzielnego prowadzenia moderowanych sesji problemowo-projektowych.",
+      "cta": { "label": "Poznaj ścieżkę rozwoju", "href": "#poziomy" },
+      "image": { "src": "/images/akademia-tablica", "alt": "Zespół analizuje karteczki na tablicy w biurze" }
+    },
+    "levelsTitle": "Cztery poziomy rozwoju",
+    "levelsCta": "Zobacz terminy",
+    "growthTitle": "Jak się rozwijasz?",
+    "learn": {
+      "image": { "src": "/images/stol-sesja", "alt": "Zespół układa karteczki na dużym arkuszu na stole" },
+      "title": "Ucz się poprzez działanie",
+      "text": "Pracuj na konkretnych sytuacjach, testuj narzędzia i wspólnie wypracowuj rozwiązania. Doświadcz metody z perspektywy uczestnika i moderatora.",
+      "cta": { "label": "Poznaj metodę", "page": "o-metodzie" }
+    },
+    "groupsTitle": "Dla kogo jest Akademia?",
+    "cta": {
+      "title": "Sprawdź najbliższe szkolenia",
+      "text": "Terminy kolejnych edycji będą publikowane w kalendarzu.",
+      "cta": { "label": "Przejdź do kalendarza", "page": "kalendarz" }
+    }
+  },
+  "kalendarz": {
+    "hero": {
+      "title": "Kalendarz szkoleń",
+      "lead": "Zaplanuj rozwój w Akademii Notestormingu. Sprawdź dostępne edycje i wybierz poziom odpowiedni dla siebie.",
+      "note": { "label": "Terminy", "icon": "calendar", "color": "yellow" }
+    },
+    "finderTitle": "Znajdź szkolenie",
+    "ui": {
+      "allLevels": "Wszystkie poziomy",
+      "levelsLabel": "Poziom",
+      "formLabel": "Miejsce / forma",
+      "forms": [
+        { "value": "", "label": "Miejsce / forma" },
+        { "value": "stacjonarnie", "label": "Stacjonarnie" },
+        { "value": "online", "label": "Online" }
+      ],
+      "month": "Miesiąc",
+      "list": "Lista",
+      "viewLabel": "Widok kalendarza",
+      "prevMonth": "Poprzedni miesiąc",
+      "nextMonth": "Następny miesiąc",
+      "weekdays": ["Pon", "Wt", "Śr", "Czw", "Pt", "Sob", "Ndz"],
+      "months": ["Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec", "Lipiec", "Sierpień", "Wrzesień", "Październik", "Listopad", "Grudzień"],
+      "emptyMonth": "Brak ogłoszonych terminów w wybranym miesiącu.",
+      "emptyList": "Brak ogłoszonych terminów dla wybranych filtrów.",
+      "clear": "Wyczyść filtry"
+    },
+    "events": [],
+    "upcomingTitle": "Nadchodzące szkolenia",
+    "upcoming": [
+      {
+        "level": "adept",
+        "status": "Terminy w przygotowaniu",
+        "text": "Informacje o kolejnej edycji pojawią się po ustaleniu daty i miejsca.",
+        "cta": { "label": "Powiadom mnie", "stubNote": "[Zapis na powiadomienia: niepodłączony]" }
+      }
+    ],
+    "start": {
+      "image": { "src": "/images/flipchart", "alt": "Trzy osoby pracują z karteczkami przy flipcharcie" },
+      "title": "Nie wiesz, od czego zacząć?",
+      "text": "Poznaj cztery poziomy Akademii i wybierz ścieżkę odpowiadającą Twojemu doświadczeniu.",
+      "cta": { "label": "Poznaj Akademię", "page": "akademia" }
+    },
+    "org": {
+      "title": "Szkolenie dla Twojej organizacji",
+      "text": "Możesz również zapytać o szkolenie zamknięte dla swojego zespołu.",
+      "cta": { "label": "Dla firm", "page": "dla-firm" }
+    }
+  },
+  "sklep": {
+    "hero": {
+      "title": "Sklep Notestormingu",
+      "lead": "Książka, narzędzia i szkolenia: wybierz materiały, które pomogą Ci pracować z metodą.",
+      "note": { "label": "Materiały", "icon": "presentation", "color": "gray" }
+    },
+    "filters": [
+      { "value": "", "label": "Wszystko" },
+      { "value": "ksiazki", "label": "Książki" },
+      { "value": "szkolenia", "label": "Szkolenia" }
+    ],
+    "filtersLabel": "Kategoria materiałów",
+    "bookKind": "Książka • wydanie polskie",
+    "bookText": "50 narzędzi, schematy oraz przykłady zastosowań.",
+    "training": {
+      "kind": "Szkolenia • Akademia Notestormingu",
+      "title": "Szkolenia Akademii Notestormingu",
+      "text": "Cztery poziomy rozwoju: Adept, Praktyk, Expert i Master. Wybierz poziom i sprawdź terminy edycji.",
+      "cta": { "label": "Zobacz kalendarz", "page": "kalendarz" }
+    },
+    "workshopTitle": "Rozwijaj swój warsztat",
+    "workshop": [
+      {
+        "image": { "src": "/images/siatka-oceny", "alt": "Cztery osoby analizują arkusz z karteczkami na stole" },
+        "title": "Szkolenia Akademii",
+        "text": "Wybierz poziom i sprawdź terminy edycji.",
+        "cta": { "label": "Zobacz kalendarz", "page": "kalendarz" }
+      },
+      {
+        "notes": [
+          { "label": "Narzędzia", "icon": "wrench", "color": "navy" },
+          { "label": "Plansze", "icon": "table", "color": "yellow" },
+          { "label": "Cele", "icon": "target", "color": "gray" }
+        ],
+        "title": "Materiały do pracy",
+        "text": "Poznaj narzędzia i ich zastosowania w katalogu.",
+        "cta": { "label": "Przejdź do katalogu", "page": "narzedzia" }
+      }
+    ],
+    "practice": {
+      "image": { "src": "/images/trojka-stol", "alt": "Trzy osoby pracują nad schematem z karteczek na stole" },
+      "title": "Z książki do praktyki",
+      "text": "Zobacz, jak korzystać z atlasu podczas pracy indywidualnej i zespołowej. Wybierz narzędzie, przygotuj karteczki i zacznij porządkować informacje.",
+      "cta": { "label": "Poznaj narzędzia", "page": "narzedzia" }
+    },
+    "contact": {
+      "title": "Chcesz dowiedzieć się więcej o materiałach?",
+      "text": "Skontaktuj się w sprawie wykorzystania Notestormingu w organizacji.",
+      "cta": { "label": "Skontaktuj się", "page": "kontakt" }
+    }
+  },
+  "oMetodzie": {
+    "hero": {
+      "title": "Na czym polega Notestorming?",
+      "lead": "Autorska metoda rozwiązywania problemów i podejmowania decyzji w grupie z wykorzystaniem karteczek samoprzylepnych.",
+      "cta": { "label": "Zobacz, jak to działa", "href": "#jak-to-dziala" },
+      "image": { "src": "/images/krag-szyba", "alt": "Zespół omawia karteczki ułożone w okrąg na szklanej ścianie" }
+    },
+    "howTitle": "Jak to działa?",
+    "howSubtitle": "Cztery kluczowe mechanizmy metody Notestorming.",
+    "next": "Dalej",
+    "mechanisms": [
+      {
+        "note": { "label": "Materializacja", "icon": "book", "color": "yellow" },
+        "title": "Zobacz to, co masz w głowie",
+        "text": "Zapisuj informacje na karteczkach. To, co do tej pory było niewidoczne, staje się dostępne dla całego zespołu."
+      },
+      {
+        "note": { "label": "Obiektywizacja", "icon": "search", "color": "gray" },
+        "title": "[Mechanizm OBIEKTYWIZACJA, tytuł: UZUPEŁNIJ]",
+        "text": "[Mechanizm OBIEKTYWIZACJA, opis z książki: UZUPEŁNIJ]"
+      },
+      {
+        "note": { "label": "Strukturyzacja", "icon": "workflow", "color": "navy" },
+        "title": "[Mechanizm STRUKTURYZACJA, tytuł: UZUPEŁNIJ]",
+        "text": "[Mechanizm STRUKTURYZACJA, opis z książki: UZUPEŁNIJ]"
+      },
+      {
+        "note": { "label": "Demokratyzacja", "icon": "users", "color": "black" },
+        "title": "[Mechanizm DEMOKRATYZACJA, tytuł: UZUPEŁNIJ]",
+        "text": "[Mechanizm DEMOKRATYZACJA, opis z książki: UZUPEŁNIJ]"
+      }
+    ],
+    "processTitle": "Od problemu do rozwiązania",
+    "processSubtitle": "Przykładowy przebieg moderowanej sesji problemowo-projektowej.",
+    "process": [
+      { "note": { "label": "Cel", "icon": "target", "color": "yellow" }, "caption": "Określ problem i cel" },
+      { "note": { "label": "Wybór", "icon": "clipboard", "color": "gray" }, "caption": "Dobierz narzędzie" },
+      { "note": { "label": "Pomysły", "icon": "lightbulb", "color": "navy" }, "caption": "Zapisz informacje" },
+      { "note": { "label": "Struktura", "icon": "network", "color": "black" }, "caption": "Uporządkuj i analizuj" },
+      { "note": { "label": "Decyzja", "icon": "checklist", "color": "yellow" }, "caption": "Wypracuj rezultat" }
+    ],
+    "space": {
+      "image": { "src": "/images/przestrzen-myslenia", "alt": "Zespół rozmawia przy karteczkach ułożonych w okrąg na szybie" },
+      "title": "Wspólna przestrzeń myślenia",
+      "text": "Karteczki pozwalają przenosić i grupować informacje, dostrzegać zależności oraz konfrontować różne perspektywy. Narzędzia nadają tej pracy strukturę.",
+      "cta": { "label": "Poznaj 50 narzędzi", "page": "narzedzia" }
+    },
+    "author": {
+      "title": "Autor i geneza metody",
+      "portrait": "[Portret dr. Dariusza Górasa: UZUPEŁNIJ plik zdjęcia]",
+      "name": "dr Dariusz Góras",
+      "text": "Autor Notestormingu, trener biznesu i konsultant. Metoda wyrasta z doświadczeń w moderowaniu sesji, rozwiązywaniu problemów i rozwijaniu zespołów.",
+      "stats": [
+        { "value": "30 lat", "label": "doświadczenia" },
+        { "value": "50", "label": "narzędzi" },
+        { "value": "2024", "label": "wydanie atlasu" }
+      ],
+      "cta": { "label": "Więcej o autorze", "page": "o-autorze" }
+    },
+    "book": {
+      "title": "Poznaj pełną metodykę w książce",
+      "text": "Atlas 50 narzędzi rozwiązywania problemów w biznesie i rozwoju osobistym.",
+      "cta": { "label": "Zobacz książkę", "page": "sklep" }
+    }
+  },
+  "dlaFirm": {
+    "hero": {
+      "title": "Notestorming w Twojej organizacji",
+      "lead": "Wasz zespół, Wasz problem i moderowany proces prowadzący do wspólnie wypracowanych rozwiązań.",
+      "cta": { "label": "Porozmawiajmy o współpracy", "href": "#formularz" },
+      "image": { "src": "/images/stol-sesja", "alt": "Zespół pracuje przy stole nad układem karteczek" }
+    },
+    "formsTitle": "Jak możemy współpracować?",
+    "forms": [
+      { "note": { "label": "Sesje", "icon": "podium", "color": "yellow" }, "title": "Moderowane sesje problemowo-projektowe", "text": "Wspólna praca nad rzeczywistym problemem, projektem lub decyzją." },
+      { "note": { "label": "Szkolenia", "icon": "cycle", "color": "gray" }, "title": "Szkolenia zamknięte", "text": "Rozwój kompetencji w zakresie rozwiązywania problemów i pracy grupowej." },
+      { "note": { "label": "Moderatorzy", "icon": "boxes", "color": "navy" }, "title": "Rozwój wewnętrznych moderatorów", "text": "Rozwijanie umiejętności samodzielnego stosowania metody w organizacji." }
+    ],
+    "processTitle": "Jak przebiega współpraca?",
+    "process": [
+      { "note": { "label": "Cel", "icon": "target", "color": "yellow" }, "caption": "Definiujemy wyzwanie" },
+      { "note": { "label": "Dobór", "icon": "clipboard", "color": "gray" }, "caption": "Dobieramy narzędzia" },
+      { "note": { "label": "Sesja", "icon": "podium", "color": "navy" }, "caption": "Moderujemy pracę" },
+      { "note": { "label": "Rezultat", "icon": "checklist", "color": "black" }, "caption": "Porządkujemy ustalenia" }
+    ],
+    "real": {
+      "image": { "src": "/images/siatka-oceny", "alt": "Cztery osoby analizują arkusz z karteczkami na stole" },
+      "title": "Pracujemy na realnych wyzwaniach",
+      "text": "Doskonalenie procesów, projekty zmian, problemy zespołowe, wybór rozwiązań i planowanie wdrożenia. Punktem wyjścia jest sytuacja Twojej organizacji.",
+      "cta": { "label": "Zobacz metodę", "page": "o-metodzie" }
+    },
+    "form": {
+      "title": "Porozmawiajmy o Twoim wyzwaniu",
+      "text": "Opisz krótko sytuację i potrzeby zespołu. To dobry punkt wyjścia do rozmowy o współpracy.",
+      "company": "Firma",
+      "name": "Imię i nazwisko",
+      "email": "Adres e-mail",
+      "phone": "Telefon (opcjonalnie)",
+      "message": "Problem lub wyzwanie",
+      "messagePlaceholder": "Opisz sytuację, zespół i oczekiwany rezultat…",
+      "privacy": "[Informacja o przetwarzaniu danych osobowych: UZUPEŁNIJ po konsultacji prawnej]",
+      "submit": "Wyślij zapytanie",
+      "notConnected": "[Formularz niepodłączony: wiadomość nie została wysłana. Odbiorca i integracja do ustalenia.]",
+      "required": "To pole jest wymagane.",
+      "invalidEmail": "Wpisz poprawny adres e-mail."
+    }
+  }
+}

@@ -4,6 +4,7 @@ import type { Locale } from "./i18n";
 import sitePl from "@/content/pl/site.json";
 import homePl from "@/content/pl/home.json";
 import commonPl from "@/content/pl/common.json";
+import viewsPl from "@/content/pl/views.json";
 import pagesPl from "@/content/pl/pages.json";
 import toolsPl from "@/content/pl/tools.json";
 
@@ -175,11 +176,119 @@ export type ToolsContent = {
   tools: Tool[];
 };
 
+/** Sekcja zdjęcie + tekst + przycisk. */
+export type ImageBlock = { image: Img; title: string; text: string; cta: Cta };
+export type Band = { title: string; text: string; cta: Cta };
+export type Step = { note: Note; caption: string };
+
+/** Szkolenie w kalendarzu. Na razie brak potwierdzonych terminów (lista pusta). */
+export type CalendarEvent = {
+  date: string; // RRRR-MM-DD
+  level: string; // slug poziomu
+  title: string;
+  form: string; // "stacjonarnie" | "online"
+  place: string;
+  page?: string;
+};
+
+export type ViewsContent = {
+  akademia: {
+    hero: { title: string; lead: string; cta: Cta; image: Img };
+    levelsTitle: string;
+    levelsCta: string;
+    growthTitle: string;
+    learn: ImageBlock;
+    groupsTitle: string;
+    cta: Band;
+  };
+  kalendarz: {
+    hero: { title: string; lead: string; note: Note };
+    finderTitle: string;
+    ui: {
+      allLevels: string;
+      levelsLabel: string;
+      formLabel: string;
+      forms: { value: string; label: string }[];
+      month: string;
+      list: string;
+      viewLabel: string;
+      prevMonth: string;
+      nextMonth: string;
+      weekdays: string[];
+      months: string[];
+      emptyMonth: string;
+      emptyList: string;
+      clear: string;
+    };
+    events: CalendarEvent[];
+    upcomingTitle: string;
+    upcoming: { level: string; status: string; text: string; cta: Cta }[];
+    start: ImageBlock;
+    org: Band;
+  };
+  sklep: {
+    hero: { title: string; lead: string; note: Note };
+    filters: { value: string; label: string }[];
+    filtersLabel: string;
+    bookKind: string;
+    bookText: string;
+    training: { kind: string; title: string; text: string; cta: Cta };
+    workshopTitle: string;
+    workshop: { image?: Img; notes?: Note[]; title: string; text: string; cta: Cta }[];
+    practice: ImageBlock;
+    contact: Band;
+  };
+  oMetodzie: {
+    hero: { title: string; lead: string; cta: Cta; image: Img };
+    howTitle: string;
+    howSubtitle: string;
+    next: string;
+    mechanisms: NoteTab[];
+    processTitle: string;
+    processSubtitle: string;
+    process: Step[];
+    space: ImageBlock;
+    author: {
+      title: string;
+      portrait: string;
+      name: string;
+      text: string;
+      stats: { value: string; label: string }[];
+      cta: Cta;
+    };
+    book: Band;
+  };
+  dlaFirm: {
+    hero: { title: string; lead: string; cta: Cta; image: Img };
+    formsTitle: string;
+    forms: { note: Note; title: string; text: string }[];
+    processTitle: string;
+    process: Step[];
+    real: ImageBlock;
+    form: {
+      title: string;
+      text: string;
+      company: string;
+      name: string;
+      email: string;
+      phone: string;
+      message: string;
+      messagePlaceholder: string;
+      privacy: string;
+      submit: string;
+      notConnected: string;
+      required: string;
+      invalidEmail: string;
+    };
+  };
+};
+
 const content = {
   pl: {
     site: sitePl as SiteContent,
     home: homePl as HomeContent,
     common: commonPl as CommonContent,
+    views: viewsPl as ViewsContent,
     pages: pagesPl as PageContent[],
     tools: toolsPl as ToolsContent,
   },
@@ -188,6 +297,7 @@ const content = {
 export const getSite = (lang: Locale) => content[lang].site;
 export const getHome = (lang: Locale) => content[lang].home;
 export const getCommon = (lang: Locale) => content[lang].common;
+export const getViews = (lang: Locale) => content[lang].views;
 export const getPages = (lang: Locale) => content[lang].pages;
 export const getPage = (lang: Locale, slug: string) =>
   content[lang].pages.find((p) => p.slug === slug);
