@@ -10,3 +10,9 @@ export const asset = (path: string) => `${basePath}${path}`;
 /** Katalog: /pl/narzedzia/, kategoria: /pl/narzedzia/[kategoria]/, narzędzie: .../[narzedzie]/ */
 export const toolsHref = (lang: Locale, category?: string, tool?: string) =>
   `/${lang}/narzedzia/${category ? `${category}/` : ""}${tool ? `${tool}/` : ""}`;
+
+/** Adres podstrony narzędzia albo undefined, gdy narzędzie nie ma podstrony (brak pola detail). */
+export const toolDetailHref = (
+  lang: Locale,
+  tool: { slug: string; category: string; detail?: unknown },
+) => (tool.detail && tool.category ? toolsHref(lang, tool.category, tool.slug) : undefined);

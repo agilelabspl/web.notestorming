@@ -26,7 +26,7 @@ export function BrandNote({
   note,
   index = 0,
   className = "",
-  labelClassName = "text-[clamp(0.85rem,0.6rem+0.9vw,1.6rem)]",
+  labelClassName = "text-[clamp(1rem,0.6rem+1.15vw,1.95rem)]",
 }: {
   note: Note;
   index?: number;
@@ -130,11 +130,14 @@ export function SectionTitle({
   children,
   as: Tag = "h2",
   center = false,
+  size,
   className = "",
   id,
 }: {
   children: string;
   as?: "h1" | "h2";
+  /** "md": mniejszy nagłówek w sekcjach zdjęcie + tekst (jak w makietach). */
+  size?: "md";
   center?: boolean;
   className?: string;
   id?: string;
@@ -142,7 +145,7 @@ export function SectionTitle({
   return (
     <Tag
       id={id}
-      className={`title-bar font-extrabold text-brand-navy ${Tag === "h1" ? "text-h1" : "text-h2"} ${
+      className={`title-bar font-extrabold text-brand-navy ${size === "md" ? "text-[clamp(1.6rem,1.1rem+1.6vw,2.75rem)] leading-[1.15]" : Tag === "h1" ? "text-h1" : "text-h2"} ${
         center ? "title-bar-center text-center" : ""
       } ${className}`}
     >
@@ -258,6 +261,7 @@ export function CtaBand({
   cta,
   lang,
   tone = "navy",
+  stacked = false,
   className = "",
 }: {
   title: string;
@@ -265,13 +269,16 @@ export function CtaBand({
   cta: Cta;
   lang: Locale;
   tone?: "navy" | "gray" | "white";
+  /** Przycisk pod tekstem zamiast po prawej (02.06: dwa równorzędne bloki). */
+  stacked?: boolean;
   className?: string;
 }) {
   const bg = { navy: "bg-brand-navy text-white", gray: "bg-bg-muted", white: "bg-white" }[tone];
+  const layout = stacked ? "" : "md:flex-row md:items-center md:justify-between";
   return (
     <div
       data-reveal
-      className={`flex flex-col gap-6 rounded-2xl px-6 py-7 md:flex-row md:items-center md:justify-between md:px-8 ${bg} ${className}`}
+      className={`flex flex-col gap-6 rounded-2xl px-6 py-7 md:px-8 ${layout} ${bg} ${className}`}
     >
       <div>
         <h2 className={`font-display text-h3 font-extrabold ${tone === "navy" ? "text-white" : "text-brand-navy"}`}>
@@ -318,7 +325,7 @@ export function ImageTextSection({
           imgClassName="aspect-[29/15]"
         />
         <div data-reveal>
-          <SectionTitle>{title}</SectionTitle>
+          <SectionTitle size="md">{title}</SectionTitle>
           <p className="mt-6 text-lead">
             <Txt>{text}</Txt>
           </p>

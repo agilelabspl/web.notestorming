@@ -5,8 +5,9 @@ import { StickyNote } from "../StickyNote";
 import { Txt } from "../Txt";
 
 /**
- * Karta narzędzia (Dok. 1, rozdz. 11; Dok. 2, rozdz. 5): karteczka z ikoną,
- * nazwa, kategoria. Opis 1 zdanie: na desktopie po najechaniu, na dotyku zawsze.
+ * Karta narzędzia (01.03, 02.05): karteczka, kategoria, nazwa, opis, link.
+ * Link tylko gdy narzędzie ma podstronę; bez niej karta jest informacyjna,
+ * bez martwego przycisku (Dok. 4 G.03).
  */
 export function ToolCard({
   tool,
@@ -14,35 +15,51 @@ export function ToolCard({
   categoryName,
   cta,
   rotate = 0,
+  fold = "bl",
 }: {
   tool: Tool;
-  href: string;
+  href?: string;
   categoryName: string;
   cta: string;
   rotate?: number;
+  fold?: "tl" | "tr" | "bl" | "br";
 }) {
-  return (
-    <Link href={href} className="card group flex h-full flex-col p-6 focus-visible:outline-3 focus-visible:outline-brand-navy">
-      <div className="flex items-start gap-5">
+  const body = (
+    <>
+      <div className="flex justify-center pb-6 pt-2">
         <StickyNote
           color={tool.color}
           icon={tool.icon}
+          label={tool.name}
           rotate={rotate}
-          className="w-20 shrink-0 transition-[rotate] duration-300 group-hover:rotate-2"
+          fold={fold}
+          className="w-[min(100%,10.5rem)] transition-[translate] duration-200 group-hover:-translate-y-1"
+          labelClassName="font-bold text-[1.05rem]"
         />
-        <div className="min-w-0">
-          <span className="inline-block rounded-full bg-bg-muted px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-neutral-700">
-            {categoryName}
-          </span>
-          <h3 className="mt-2 text-lg font-black leading-snug text-brand-navy">{tool.name}</h3>
-        </div>
       </div>
-      <p className="mt-4 flex-1 text-sm text-neutral-700 transition-opacity duration-300 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-visible:opacity-100">
+      <p className="text-[0.95rem] text-neutral-600">
+        <Txt>{categoryName}</Txt>
+      </p>
+      <h3 className="mt-1 font-display text-[1.45rem] font-extrabold leading-tight">{tool.name}</h3>
+      <p className="mt-3 flex-1 text-[1.05rem]">
         <Txt>{tool.short}</Txt>
       </p>
-      <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-navy">
-        {cta} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-      </span>
+      {href && (
+        <span className="bar-link mt-5 self-start">
+          {cta} <ArrowRight className="h-4 w-4" strokeWidth={3} aria-hidden />
+        </span>
+      )}
+    </>
+  );
+
+  return href ? (
+    <Link
+      href={href}
+      className="card card-hover group flex h-full flex-col px-5 pb-5 pt-5 focus-visible:outline-3 focus-visible:outline-brand-navy"
+    >
+      {body}
     </Link>
+  ) : (
+    <div className="card flex h-full flex-col px-5 pb-5 pt-5">{body}</div>
   );
 }

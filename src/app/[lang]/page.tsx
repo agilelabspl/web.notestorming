@@ -1,18 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
-  About,
   Academy,
   Audience,
-  Blog,
+  Benefits,
   Book,
   Hero,
-  Newsletter,
-  Tools,
+  ToolsTeaser,
   Trainings,
-  Trust,
 } from "@/components/home/HomeSections";
-import { getAcademy, getHome, getToolsContent } from "@/lib/content";
+import { getCommon, getHome, getSite, getToolsContent } from "@/lib/content";
 import { hasLocale } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
@@ -25,22 +22,17 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
 export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
-  const home = getHome(lang);
-  const academy = getAcademy(lang);
-  const p = { home, lang };
+  const p = { home: getHome(lang), common: getCommon(lang), site: getSite(lang), lang };
 
   return (
     <>
       <Hero {...p} />
-      <About {...p} />
-      <Tools {...p} tools={getToolsContent(lang)} />
-      <Audience {...p} />
-      <Academy {...p} academy={academy} />
+      <Benefits {...p} />
+      <ToolsTeaser {...p} tools={getToolsContent(lang)} />
+      <Academy {...p} />
       <Trainings {...p} />
       <Book {...p} />
-      <Trust {...p} />
-      <Blog {...p} />
-      <Newsletter {...p} />
+      <Audience {...p} />
     </>
   );
 }

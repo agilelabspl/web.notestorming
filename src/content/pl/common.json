@@ -1,0 +1,56 @@
+{
+  "_info": "Treści wspólne dla kilku widoków (makiety 00, 01, 03, 05, 06). Zmiana tutaj działa wszędzie.",
+  "groups": [
+    { "title": "Edukatorzy", "text": "Praca z grupą i proces uczenia się." },
+    { "title": "Coachowie i terapeuci", "text": "Porządkowanie myśli i perspektyw." },
+    { "title": "Agile / Lean", "text": "Usprawnianie procesów i współpracy." },
+    { "title": "Liderzy zespołów", "text": "Rozwiązywanie problemów w zespole." },
+    { "title": "Dyrektorzy i właściciele", "text": "Myślenie strategiczne i decyzje." },
+    { "title": "HR i specjaliści", "text": "Facylitacja i rozwój organizacji." }
+  ],
+  "levels": [
+    {
+      "slug": "adept",
+      "name": "Notestorming Adept",
+      "short": "Adept",
+      "note": { "label": "Adept", "icon": "book", "color": "yellow" },
+      "panelTitle": "Adept: zacznij od podstaw",
+      "panelText": "Poznaj zasady metody i pierwsze narzędzia. Naucz się zapisywać, porządkować i analizować informacje w grupie.",
+      "cardText": "Pierwsze doświadczenie z metodą i praktycznymi narzędziami."
+    },
+    {
+      "slug": "praktyk",
+      "name": "Notestorming Praktyk",
+      "short": "Praktyk",
+      "note": { "label": "Praktyk", "icon": "cycle", "color": "gray" },
+      "panelTitle": "Praktyk: poszerz warsztat",
+      "panelText": "Poszerzasz warsztat i pewniej prowadzisz grupę. [Szczegóły poziomu: UZUPEŁNIJ]",
+      "cardText": "Pogłębiaj warsztat i wykorzystuj narzędzia w pracy z grupą."
+    },
+    {
+      "slug": "expert",
+      "name": "Notestorming Expert",
+      "short": "Expert",
+      "note": { "label": "Expert", "icon": "award", "color": "navy" },
+      "panelTitle": "Expert: pracuj samodzielnie",
+      "panelText": "Zdobywasz certyfikat i pracujesz metodą samodzielnie. [Szczegóły poziomu: UZUPEŁNIJ]",
+      "cardText": "Rozwijaj samodzielność w prowadzeniu sesji; ścieżka certyfikacji."
+    },
+    {
+      "slug": "master",
+      "name": "Notestorming Master",
+      "short": "Master",
+      "note": { "label": "Master", "icon": "boxes", "color": "black" },
+      "panelTitle": "Master: ścieżka docelowa",
+      "panelText": "Rozwijasz metodę i markę, łącząc pracę analogową z cyfrową i AI. Poziom planowany. [Termin startu: UZUPEŁNIJ]",
+      "cardText": "Docelowa ścieżka rozwijania metody, także w środowisku cyfrowym i AI."
+    }
+  ],
+  "book": {
+    "title": "Notestorming. Atlas narzędzi rozwiązywania problemów",
+    "subtitle": "w biznesie i rozwoju osobistym",
+    "byline": "Dariusz Góras • Onepress",
+    "cover": "[Okładka książki: UZUPEŁNIJ plik graficzny]",
+    "publisherCta": { "label": "Sprawdź u wydawcy", "stubNote": "[Adres oferty u wydawcy: UZUPEŁNIJ]" }
+  }
+}

@@ -3,7 +3,7 @@
 import type { Locale } from "./i18n";
 import sitePl from "@/content/pl/site.json";
 import homePl from "@/content/pl/home.json";
-import academyPl from "@/content/pl/academy.json";
+import commonPl from "@/content/pl/common.json";
 import pagesPl from "@/content/pl/pages.json";
 import toolsPl from "@/content/pl/tools.json";
 
@@ -45,36 +45,44 @@ export type SiteContent = {
   photoCaption: string;
 };
 
-export type HomeContent = {
-  meta: { title: string; description: string };
-  hero: { title: string; titleNote: string; subtitle: string; image: Img; primary: PageLink; secondary: PageLink };
-  about: {
-    title: string;
-    text: string;
-    image: Img;
-    notes: { label: string; icon: string; color: NoteColor }[];
-    notesNote: string;
-    cta: PageLink;
-  };
-  tools: { title: string; subtitle: string; note: string; cta: PageLink };
-  audience: {
-    title: string;
-    subtitle: string;
-    items: { title: string; text: string; icon: string; page: string }[];
-    linkLabel: string;
-  };
-  academy: { title: string; subtitle: string; cta: PageLink };
-  trainings: { title: string; empty: string; cta: PageLink };
-  book: { title: string; text: string; availability: string; coverPlaceholder: string; cta: PageLink };
-  trust: { title: string; counters: { value: string; label: string }[]; logosNote: string; logosCount: number };
-  blog: { title: string; note: string; items: { title: string; date: string; lead: string }[]; cta: PageLink };
-  newsletter: { title: string; text: string; question: PageLink };
-  forms: { nameLabel: string; emailLabel: string; consent: string; submit: string; notConnected: string };
+export type Level = {
+  slug: string;
+  name: string;
+  short: string;
+  note: Note;
+  panelTitle: string;
+  panelText: string;
+  cardText: string;
 };
 
-export type AcademyContent = {
-  levels: { name: string; text: string; status: string; color: NoteColor }[];
-  levelLink: string;
+export type CommonContent = {
+  groups: { title: string; text: string }[];
+  levels: Level[];
+  book: { title: string; subtitle: string; byline: string; cover: string; publisherCta: Cta };
+};
+
+/** Pozycja przełącznika z karteczkami (korzyści, mechanizmy). */
+export type NoteTab = { note: Note; title: string; text: string; cta?: Cta };
+
+export type HomeContent = {
+  meta: { title: string; description: string };
+  hero: { title: string; subtitle: string; text: string; cta: Cta; notes: Note[] };
+  benefits: { title: string; subtitle: string; items: NoteTab[] };
+  tools: {
+    title: string;
+    slides: string[];
+    toolCta: string;
+    catalogCta: string;
+    prev: string;
+    next: string;
+    slideLabel: string;
+    all: Cta;
+  };
+  academy: { title: string; text: string; image: Img; cta: Cta };
+  trainings: { title: string; level: string; text: string; cta: Cta };
+  book: { title: string; text: string; cta: Cta };
+  audience: { title: string; subtitle: string };
+  business: { title: string; text: string; cta: Cta };
 };
 
 export type PageBlock =
@@ -82,8 +90,7 @@ export type PageBlock =
   | { type: "list"; heading?: string; items: string[] }
   | { type: "cards"; heading?: string; items: { title: string; text: string }[] }
   | { type: "faq"; heading?: string; items: { q: string; a: string }[] }
-  | { type: "placeholder"; heading?: string; text: string }
-  | { type: "academy" };
+  | { type: "placeholder"; heading?: string; text: string };
 
 export type PageContent = {
   slug: string;
@@ -99,41 +106,71 @@ export type PageContent = {
 
 export type ToolCategory = { slug: string; name: string; description: string };
 
+export type ToolDetail = {
+  lead: string;
+  heroCta: Cta;
+  howTitle: string;
+  schema: string;
+  schemaCaption: string;
+  howHeading: string;
+  howText: string;
+  steps: string[];
+  whenTitle: string;
+  when: { title: string; text: string }[];
+  visible: { image: Img; title: string; text: string; cta: Cta };
+  related: string[];
+  academy: { title: string; text: string; cta: Cta };
+  book: { title: string; text: string; cta: Cta };
+};
+
 export type Tool = {
   slug: string;
   name: string;
+  /** "" = kategoria jeszcze nieznana (dane zastępcze) */
   category: string;
   order: number;
-  featured: boolean;
   color: NoteColor;
   icon: string;
   short: string;
-  description: string;
-  whenToUse: string[];
-  related: string[];
+  description?: string;
+  /** Tylko narzędzia z podstroną (na razie Diagram Ishikawy). */
+  detail?: ToolDetail;
+};
+
+export type ToolsUi = {
+  searchLabel: string;
+  searchPlaceholder: string;
+  categoryLabel: string;
+  all: string;
+  sortLabel: string;
+  sortBook: string;
+  sortAlpha: string;
+  count: string;
+  range: string;
+  empty: string;
+  clear: string;
+  cardCta: string;
+  noCategory: string;
+  pagePrev: string;
+  pageNext: string;
+  pageLabel: string;
+  pagination: string;
+  perPage: number;
+  relatedHeading: string;
+  allTools: PageLink;
 };
 
 export type ToolsContent = {
-  ui: {
-    searchLabel: string;
-    searchPlaceholder: string;
-    categoryLabel: string;
-    all: string;
-    sortLabel: string;
-    sortBook: string;
-    sortAlpha: string;
-    count: string;
-    empty: string;
-    cardCta: string;
-    categoryHeading: string;
-    whenHeading: string;
-    visualPlaceholder: string;
-    relatedHeading: string;
-    ctaHeading: string;
-    ctaAcademy: PageLink;
-    ctaBook: PageLink;
-    allTools: PageLink;
+  page: {
+    hero: { title: string; lead: string; cta: Cta; image: Img; notes: string[] };
+    catalogTitle: string;
+    catalogHint: string;
+    bookTitle: string;
+    bookText: string;
+    bookCta: Cta;
+    academy: { title: string; text: string; cta: Cta };
   };
+  ui: ToolsUi;
   categories: ToolCategory[];
   tools: Tool[];
 };
@@ -142,7 +179,7 @@ const content = {
   pl: {
     site: sitePl as SiteContent,
     home: homePl as HomeContent,
-    academy: academyPl as AcademyContent,
+    common: commonPl as CommonContent,
     pages: pagesPl as PageContent[],
     tools: toolsPl as ToolsContent,
   },
@@ -150,7 +187,7 @@ const content = {
 
 export const getSite = (lang: Locale) => content[lang].site;
 export const getHome = (lang: Locale) => content[lang].home;
-export const getAcademy = (lang: Locale) => content[lang].academy;
+export const getCommon = (lang: Locale) => content[lang].common;
 export const getPages = (lang: Locale) => content[lang].pages;
 export const getPage = (lang: Locale, slug: string) =>
   content[lang].pages.find((p) => p.slug === slug);

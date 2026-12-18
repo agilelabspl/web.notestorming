@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/PageHeader";
-import { RelatedLinks } from "@/components/RelatedLinks";
 import { ToolsCatalog } from "@/components/tools/ToolsCatalog";
 import { getPage, getSite, getToolCategory, getToolsContent } from "@/lib/content";
 import { hasLocale, locales } from "@/lib/i18n";
@@ -44,10 +43,11 @@ export default async function ToolCategoryPage({ params }: Props) {
         title={cat.name}
         lead={cat.description}
       />
-      <div className="container-site py-section">
-        <ToolsCatalog data={getToolsContent(lang)} lang={lang} initialCategory={cat.slug} />
-      </div>
-      <RelatedLinks links={tools.related.map((r) => ({ label: r.label, href: pageHref(lang, r.page) }))} />
+      <section className="bg-bg-muted py-section">
+        <div className="container-site">
+          <ToolsCatalog data={getToolsContent(lang)} lang={lang} initialCategory={cat.slug} syncUrl={false} />
+        </div>
+      </section>
     </>
   );
 }

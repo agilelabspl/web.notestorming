@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { AcademyPath } from "@/components/AcademyPath";
 import { PageHeader } from "@/components/PageHeader";
 import { RelatedLinks } from "@/components/RelatedLinks";
 import { Txt } from "@/components/Txt";
-import { getAcademy, getPage, getPages, getSite, type PageBlock } from "@/lib/content";
-import { hasLocale, locales, type Locale } from "@/lib/i18n";
+import { getPage, getPages, getSite, type PageBlock } from "@/lib/content";
+import { hasLocale, locales } from "@/lib/i18n";
 import { pageHref } from "@/lib/paths";
 
 export const dynamicParams = false;
@@ -30,10 +29,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[slug]">):
 }
 
 function BlockHeading({ children }: { children?: string }) {
-  return children ? <h2 className="mb-6 text-h2 font-black text-brand-navy">{children}</h2> : null;
+  return children ? <h2 className="mb-6 text-h2 font-extrabold text-brand-navy">{children}</h2> : null;
 }
 
-function Block({ block, lang }: { block: PageBlock; lang: Locale }) {
+function Block({ block }: { block: PageBlock }) {
   switch (block.type) {
     case "text":
       return (
@@ -70,8 +69,9 @@ function Block({ block, lang }: { block: PageBlock; lang: Locale }) {
           <BlockHeading>{block.heading}</BlockHeading>
           <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {block.items.map((c) => (
-              <li key={c.title} className="card border-t-4 border-t-brand-yellow p-7">
-                <h3 className="text-lg font-black text-brand-navy">{c.title}</h3>
+              <li key={c.title} className="card p-7">
+                <span aria-hidden className="block h-2.5 w-16 bg-brand-yellow" />
+                <h3 className="mt-4 text-h3 font-extrabold text-brand-navy">{c.title}</h3>
                 <p className="mt-2 text-neutral-700">
                   <Txt>{c.text}</Txt>
                 </p>
@@ -110,12 +110,6 @@ function Block({ block, lang }: { block: PageBlock; lang: Locale }) {
           </div>
         </section>
       );
-    case "academy":
-      return (
-        <section className="py-4">
-          <AcademyPath academy={getAcademy(lang)} lang={lang} showLinks={false} />
-        </section>
-      );
   }
 }
 
@@ -140,7 +134,7 @@ export default async function SubPage({ params }: PageProps<"/[lang]/[slug]">) {
       {page.blocks.length > 0 && (
         <div className="container-site space-y-16 py-section">
           {page.blocks.map((b, i) => (
-            <Block key={i} block={b} lang={lang} />
+            <Block key={i} block={b} />
           ))}
         </div>
       )}
