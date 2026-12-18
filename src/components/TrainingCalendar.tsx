@@ -108,8 +108,8 @@ export function TrainingCalendar({
 
       <div className="card mt-10 p-5 md:p-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-4 md:gap-14">
-            <p className="min-w-[11ch] font-display text-[clamp(1.4rem,1rem+1.2vw,2.4rem)] font-extrabold" aria-live="polite">
+          <div className="flex flex-wrap items-center gap-3 md:gap-14">
+            <p className="font-display md:min-w-[11ch] text-[clamp(1.4rem,1rem+1.2vw,2.4rem)] font-extrabold" aria-live="polite">
               {ui.months[ym.m]} {ym.y}
             </p>
             <div className="flex gap-2">
