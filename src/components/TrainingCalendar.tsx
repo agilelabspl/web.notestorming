@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { CalendarEvent, Level, ViewsContent } from "@/lib/content";
 
 type Ui = ViewsContent["kalendarz"]["ui"];
@@ -10,8 +10,8 @@ type View = "month" | "list";
 const pad = (n: number) => String(n).padStart(2, "0");
 
 /**
- * Kalendarz szkoleń (04.02–04.03): filtr poziomu (także z ?poziom= z Akademii),
- * miejsce i forma, widok miesiąca lub listy. Pokazuje wyłącznie wydarzenia
+ * Kalendarz szkoleń (04.02–04.03): filtry poziomu i formy jako pastylki wielokrotnego
+ * wyboru (pusty wybór = wszystko; poziom także z ?poziom=adept,praktyk), widok miesiąca lub listy. Pokazuje wyłącznie wydarzenia
  * z danych: gdy ich nie ma, czytelny pusty stan, bez wymyślonych terminów.
  */
 export function TrainingCalendar({
@@ -30,36 +30,37 @@ export function TrainingCalendar({
   initialYear: number;
   initialMonth: number;
 }) {
-  const [level, setLevel] = useState("");
-  const [form, setForm] = useState("");
+  const [selLevels, setSelLevels] = useState<string[]>([]);
+  const [selForms, setSelForms] = useState<string[]>([]);
   const [view, setView] = useState<View>("month");
   const [ym, setYm] = useState({ y: initialYear, m: initialMonth });
 
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
-    const p = sp.get("poziom") ?? "";
+    const fromUrl = (sp.get("poziom") ?? "").split(",").filter((p) => levels.some((l) => l.slug === p));
     const now = new Date();
     /* eslint-disable react-hooks/set-state-in-effect -- jednorazowo po hydracji: filtr z URL, bieżący miesiąc, widok na telefonie */
-    if (levels.some((l) => l.slug === p)) setLevel(p);
+    if (fromUrl.length) setSelLevels(fromUrl);
     setYm({ y: now.getFullYear(), m: now.getMonth() });
     if (window.matchMedia("(max-width: 47.99rem)").matches) setView("list");
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [levels]);
 
-  const changeLevel = (slug: string) => {
-    setLevel(slug);
+  const changeLevels = (next: string[]) => {
+    setSelLevels(next);
     const url = new URL(window.location.href);
-    if (slug) url.searchParams.set("poziom", slug);
+    if (next.length) url.searchParams.set("poziom", next.join(","));
     else url.searchParams.delete("poziom");
     window.history.replaceState(null, "", url);
   };
+  const toggle = (list: string[], v: string) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 
   const filtered = useMemo(
     () =>
       events
-        .filter((e) => (!level || e.level === level) && (!form || e.form === form))
+        .filter((e) => (!selLevels.length || selLevels.includes(e.level)) && (!selForms.length || selForms.includes(e.form)))
         .sort((a, b) => a.date.localeCompare(b.date)),
-    [events, level, form],
+    [events, selLevels, selForms],
   );
 
   const prefix = `${ym.y}-${pad(ym.m + 1)}`;
@@ -83,27 +84,23 @@ export function TrainingCalendar({
         <div>
           <h2 className="font-display text-h3 font-extrabold">{title}</h2>
           <div role="group" aria-label={ui.levelsLabel} className="mt-5 flex flex-wrap gap-2.5">
-            <button type="button" className="chip" aria-pressed={!level} onClick={() => changeLevel("")}>
+            <button type="button" className="chip" aria-pressed={!selLevels.length} onClick={() => changeLevels([])}>
               {ui.allLevels}
             </button>
             {levels.map((l) => (
-              <button key={l.slug} type="button" className="chip" aria-pressed={level === l.slug} onClick={() => changeLevel(l.slug)}>
+              <button key={l.slug} type="button" className="chip" aria-pressed={selLevels.includes(l.slug)} onClick={() => changeLevels(toggle(selLevels, l.slug))}>
                 {l.short}
               </button>
             ))}
           </div>
         </div>
-        <label className="relative block w-full md:mt-12 md:max-w-[21rem]">
-          <span className="sr-only">{ui.formLabel}</span>
-          <select value={form} onChange={(e) => setForm(e.target.value)} className="field appearance-none pr-12">
-            {ui.forms.map((f) => (
-              <option key={f.value} value={f.value}>
-                {f.label}
-              </option>
-            ))}
-          </select>
-          <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 h-6 w-6 -translate-y-1/2" strokeWidth={2.5} />
-        </label>
+        <div role="group" aria-label={ui.formLabel} className="flex flex-wrap gap-2.5 md:self-end">
+          {ui.forms.map((f) => (
+            <button key={f.value} type="button" className="chip" aria-pressed={selForms.includes(f.value)} onClick={() => setSelForms(toggle(selForms, f.value))}>
+              {f.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="card mt-10 p-5 md:p-8">
@@ -136,7 +133,7 @@ export function TrainingCalendar({
           </div>
         </div>
 
-        <div key={`${view}-${prefix}-${level}-${form}`} className="panel-in">
+        <div key={`${view}-${prefix}-${selLevels.join()}-${selForms.join()}`} className="panel-in">
           {view === "month" ? (
             <>
               <div className="mt-8 overflow-x-auto">
@@ -195,13 +192,13 @@ export function TrainingCalendar({
           ) : (
             <div className="mt-8 flex flex-col items-start gap-4">
               <p>{ui.emptyList}</p>
-              {(level || form) && (
+              {(selLevels.length > 0 || selForms.length > 0) && (
                 <button
                   type="button"
                   className="btn btn-outline"
                   onClick={() => {
-                    changeLevel("");
-                    setForm("");
+                    changeLevels([]);
+                    setSelForms([]);
                   }}
                 >
                   {ui.clear}

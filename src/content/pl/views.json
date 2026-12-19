@@ -33,9 +33,8 @@
     "ui": {
       "allLevels": "Wszystkie poziomy",
       "levelsLabel": "Poziom",
-      "formLabel": "Miejsce / forma",
+      "formLabel": "Forma szkolenia",
       "forms": [
-        { "value": "", "label": "Miejsce / forma" },
         { "value": "stacjonarnie", "label": "Stacjonarnie" },
         { "value": "online", "label": "Online" }
       ],
