@@ -80,21 +80,19 @@ export function TrainingCalendar({
 
   return (
     <div>
-      <div className="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
-        <div>
-          <h2 className="font-display text-h3 font-extrabold">{title}</h2>
-          <div role="group" aria-label={ui.levelsLabel} className="mt-5 flex flex-wrap gap-2.5">
-            <button type="button" className="chip" aria-pressed={!selLevels.length} onClick={() => changeLevels([])}>
-              {ui.allLevels}
+      <h2 className="font-display text-h3 font-extrabold">{title}</h2>
+      <div className="mt-5 flex flex-wrap gap-2.5">
+        <div role="group" aria-label={ui.levelsLabel} className="flex flex-wrap gap-2.5">
+          <button type="button" className="chip" aria-pressed={!selLevels.length} onClick={() => changeLevels([])}>
+            {ui.allLevels}
+          </button>
+          {levels.map((l) => (
+            <button key={l.slug} type="button" className="chip" aria-pressed={selLevels.includes(l.slug)} onClick={() => changeLevels(toggle(selLevels, l.slug))}>
+              {l.short}
             </button>
-            {levels.map((l) => (
-              <button key={l.slug} type="button" className="chip" aria-pressed={selLevels.includes(l.slug)} onClick={() => changeLevels(toggle(selLevels, l.slug))}>
-                {l.short}
-              </button>
-            ))}
-          </div>
+          ))}
         </div>
-        <div role="group" aria-label={ui.formLabel} className="flex flex-wrap gap-2.5 md:self-end">
+        <div role="group" aria-label={ui.formLabel} className="flex flex-wrap gap-2.5">
           {ui.forms.map((f) => (
             <button key={f.value} type="button" className="chip" aria-pressed={selForms.includes(f.value)} onClick={() => setSelForms(toggle(selForms, f.value))}>
               {f.label}
