@@ -1,0 +1,11 @@
+// Cloudflare Workers: publikacja statycznego eksportu Next.js (folder out/).
+// Bez tego pliku wrangler deploy próbuje budować projekt przez OpenNext (serwer), co psuje wdrożenie.
+{
+  "name": "web-notestorming",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
