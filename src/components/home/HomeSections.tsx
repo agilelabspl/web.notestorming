@@ -12,7 +12,7 @@ import {
   Decor,
   Figure,
   GroupsList,
-  PlaceholderBox,
+  BookCover,
   SectionTitle,
   stagger,
 } from "../ui";
@@ -142,7 +142,7 @@ export function Book({ home, common, lang }: P) {
   return (
     <section className="bg-bg-muted py-section">
       <div className="container-site grid items-center gap-12 md:grid-cols-[minmax(0,0.85fr)_1fr] lg:gap-20">
-        <PlaceholderBox label={common.book.cover} className="aspect-[50/37] w-full shadow-[var(--shadow-note)]" />
+        <BookCover image={common.book.image} />
         <div data-reveal>
           <SectionTitle>{b.title}</SectionTitle>
           <p className="mt-8 text-lead">{b.text}</p>

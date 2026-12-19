@@ -171,7 +171,7 @@
     },
     "author": {
       "title": "Autor i geneza metody",
-      "portrait": "[Portret dr. Dariusza Górasa: UZUPEŁNIJ plik zdjęcia]",
+      "portrait": { "src": "/images/dariusz-goras", "alt": "dr Dariusz Góras przy stole z książką Notestorming" },
       "name": "dr Dariusz Góras",
       "text": "Autor Notestormingu, trener biznesu i konsultant. Metoda wyrasta z doświadczeń w moderowaniu sesji, rozwiązywaniu problemów i rozwijaniu zespołów.",
       "stats": [

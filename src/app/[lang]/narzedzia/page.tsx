@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { StickyNote } from "@/components/StickyNote";
 import { ToolsCatalog } from "@/components/tools/ToolsCatalog";
-import { CtaBand, CtaButton, Decor, PageHero, PlaceholderBox, SectionTitle } from "@/components/ui";
+import { BookCover, CtaBand, CtaButton, Decor, PageHero, SectionTitle } from "@/components/ui";
 import { Photo } from "@/components/Photo";
 import { getCommon, getPage, getSite, getToolsContent } from "@/lib/content";
 import { hasLocale } from "@/lib/i18n";
@@ -87,7 +87,7 @@ export default async function ToolsPage({ params }: PageProps<"/[lang]/narzedzia
       <section className="bg-white py-section">
         <div className="container-site">
           <div className="grid items-center gap-12 md:grid-cols-2 lg:gap-16">
-            <PlaceholderBox label={common.book.cover} className="aspect-[60/43] w-full shadow-[var(--shadow-note)]" />
+            <BookCover image={common.book.image} />
             <div data-reveal>
               <SectionTitle>{p.bookTitle}</SectionTitle>
               <p className="mt-8 text-lead">{p.bookText}</p>

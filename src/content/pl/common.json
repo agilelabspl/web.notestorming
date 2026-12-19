@@ -50,7 +50,7 @@
     "title": "Notestorming. Atlas narzędzi rozwiązywania problemów",
     "subtitle": "w biznesie i rozwoju osobistym",
     "byline": "Dariusz Góras • Onepress",
-    "cover": "[Okładka książki: UZUPEŁNIJ plik graficzny]",
-    "publisherCta": { "label": "Sprawdź u wydawcy", "stubNote": "[Adres oferty u wydawcy: UZUPEŁNIJ]" }
+    "image": { "src": "/images/ksiazka-okladka", "alt": "Okładka książki Notestorming. Atlas narzędzi rozwiązywania problemów w biznesie i rozwoju osobistym, Dariusz Góras, Onepress" },
+    "publisherCta": { "label": "Sprawdź u wydawcy", "href": "https://onepress.pl/ksiazki/notestorming-atlas-narzedzi-rozwiazywania-problemow-w-biznesie-i-rozwoju-osobistym-dariusz-goras,notest.htm#format/d" }
   }
 }

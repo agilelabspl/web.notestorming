@@ -204,6 +204,11 @@ export function PlaceholderBox({ label, className = "" }: { label: string; class
   );
 }
 
+/** Zdjęcie książki (plik od Pawła, 1041 px szerokości: bez powiększania). */
+export function BookCover({ image, className = "", sizes = "(min-width: 768px) 40vw, 100vw" }: { image: Img; className?: string; sizes?: string }) {
+  return <Photo base={image.src} widths={[800, 1041]} sizes={sizes} alt={image.alt} className={`aspect-[1041/712] w-full object-contain ${className}`} />;
+}
+
 /** Hero podstrony: tekst po lewej, zdjęcie lub karteczka po prawej. */
 export function PageHero({
   crumbs,

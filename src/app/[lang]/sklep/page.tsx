@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { Photo } from "@/components/Photo";
 import { ShopFilter } from "@/components/ShopFilter";
-import { BarLink, BrandNote, CtaBand, CtaButton, Decor, ImageTextSection, PageHero, PlaceholderBox, SectionTitle, stagger } from "@/components/ui";
+import { BarLink, BookCover, BrandNote, CtaBand, CtaButton, Decor, ImageTextSection, PageHero, SectionTitle, stagger } from "@/components/ui";
 import { getCommon, getSite, getViews } from "@/lib/content";
 import { hasLocale } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/meta";
@@ -22,7 +22,7 @@ export default async function ShopPage({ params }: PageProps<"/[lang]/sklep">) {
 
   const bookCard = (
     <article className="card grid items-center gap-8 p-6 md:grid-cols-[1fr_1fr] md:gap-14 md:p-10">
-      <PlaceholderBox label={book.cover} className="aspect-[46/33] w-full shadow-[var(--shadow-note)]" />
+      <BookCover image={book.image} />
       <div>
         <p className="text-[1.1rem]">{v.bookKind}</p>
         <h2 className="mt-2 font-display text-[clamp(1.6rem,1.1rem+1.6vw,2.6rem)] font-extrabold leading-tight">{book.title}</h2>

@@ -59,7 +59,7 @@ export type Level = {
 export type CommonContent = {
   groups: { title: string; text: string }[];
   levels: Level[];
-  book: { title: string; subtitle: string; byline: string; cover: string; publisherCta: Cta };
+  book: { title: string; subtitle: string; byline: string; image: Img; publisherCta: Cta };
 };
 
 /** Pozycja przełącznika z karteczkami (korzyści, mechanizmy). */
@@ -250,7 +250,7 @@ export type ViewsContent = {
     space: ImageBlock;
     author: {
       title: string;
-      portrait: string;
+      portrait: Img;
       name: string;
       text: string;
       stats: { value: string; label: string }[];

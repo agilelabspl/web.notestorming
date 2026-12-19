@@ -1,14 +1,15 @@
 import { notFound } from "next/navigation";
 import { NoteTabs } from "@/components/NoteTabs";
+import { Photo } from "@/components/Photo";
 import {
   BarLink,
+  BookCover,
   CtaButton,
   Decor,
   Figure,
   ImageTextSection,
   NoteSteps,
   PageHero,
-  PlaceholderBox,
   SectionTitle,
 } from "@/components/ui";
 import { getCommon, getSite, getViews } from "@/lib/content";
@@ -69,7 +70,7 @@ export default async function MethodPage({ params }: PageProps<"/[lang]/o-metodz
         <div className="container-site">
           <SectionTitle className="mb-8">{a.title}</SectionTitle>
           <div className="grid items-start gap-10 md:grid-cols-[minmax(0,22rem)_1fr] md:gap-14" data-reveal>
-            <PlaceholderBox label={a.portrait} className="aspect-square w-full" />
+            <Photo base={a.portrait.src} widths={[554]} sizes="(min-width: 768px) 22rem, 100vw" alt={a.portrait.alt} className="aspect-square w-full rounded-2xl object-cover" />
             <div>
               <h3 className="font-display text-h3 font-extrabold">{a.name}</h3>
               <p className="mt-5 text-lead">{a.text}</p>
@@ -88,7 +89,7 @@ export default async function MethodPage({ params }: PageProps<"/[lang]/o-metodz
           </div>
 
           <div className="mt-6 grid items-center gap-8 rounded-2xl bg-bg-muted p-6 sm:grid-cols-[minmax(0,16rem)_1fr] md:gap-10 md:p-8" data-reveal>
-            <PlaceholderBox label={book.cover} className="aspect-[26/18] w-full bg-white shadow-[var(--shadow-note)]" />
+            <BookCover image={book.image} sizes="16rem" />
             <div>
               <h2 className="font-display text-h3 font-extrabold">{v.book.title}</h2>
               <p className="mt-3 text-lead">{v.book.text}</p>
